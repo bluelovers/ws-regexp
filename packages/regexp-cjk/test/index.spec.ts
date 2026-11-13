@@ -1,27 +1,44 @@
+/// <reference types="node" />
+import { test, type TestContext, describe, it } from 'node:test';
 import zhRegExp, { ParserEventEmitterEvent } from '../index';
 import ParserEventEmitter from 'regexp-parser-event';
+
+import { snapshot } from 'node:test';
+
+function safeStringify(obj) {
+	const seen = new WeakSet();
+	return JSON.stringify(obj, (key, value) => {
+		if (typeof value === 'object' && value !== null) {
+			if (seen.has(value)) {
+				return '[Circular]'; // 遇到循環引用時以字串代替，或回傳 undefined 略過
+			}
+			seen.add(value);
+		}
+		return value;
+	}, 2);
+}
+
+snapshot.setDefaultSnapshotSerializers([safeStringify]);
 
 describe(`^(?:戰記)$`, () =>
 {
 	const source = `^(?:戰記)$`;
 	const expected = /^\^\(\?:\[[^\[\]]{2,}\]\[[^\[\]]{2,}\]\)\$$/;
 
-	test(`base`, () =>
+	test(`base`, (t: TestContext) =>
 	{
 
 		let actual = new zhRegExp(source, '', {
 			greedyTable: true,
 		});
 
-		expect(actual.source).toMatch(expected);
-		expect(actual.source).not.toStrictEqual(source);
-
-		//expect(actual).toBeInstanceOf(Date);
-		expect(actual).toMatchSnapshot();
+		t.assert.match(actual.source, expected);
+		t.assert.notStrictEqual(actual.source, source);
+		t.assert.snapshot(actual);
 
 	});
 
-	test(`event.on`, () =>
+	test(`event.on`, (t: TestContext) =>
 	{
 
 		let bool: boolean;
@@ -31,30 +48,21 @@ describe(`^(?:戰記)$`, () =>
 			on: {
 				[ParserEventEmitterEvent.change](ast, event)
 				{
-					/*
-					console.dir({
-						ast,
+					t.assert.snapshot({
 						event,
+						ast,
 					});
-					 */
-
-					expect({
-						event,
-						ast,
-					}).toMatchSnapshot();
 
 					bool = true;
 				},
 			},
 		});
 
-		expect(actual.source).toMatch(expected);
-		expect(actual.source).not.toStrictEqual(source);
+		t.assert.match(actual.source, expected);
+		t.assert.notStrictEqual(actual.source, source);
 
-		expect(bool).toBeTruthy();
-
-		//expect(actual).toBeInstanceOf(Date);
-		expect(actual).toMatchSnapshot();
+		t.assert.ok(bool);
+		t.assert.snapshot(actual);
 
 	});
 
@@ -66,19 +74,18 @@ describe(`check Punctuation`, () =>
 	const actual = new zhRegExp(/([\p{Punctuation}])/u);
 	const expected = /([\p{Punctuation}])/u;
 
-	test(`base`, function ()
+	test(`base`, (t: TestContext) =>
 	{
-		expect(actual.source).toStrictEqual(expected.source)
-		;
-		expect(actual).toMatchSnapshot();
+		t.assert.strictEqual(actual.source, expected.source);
+		t.assert.snapshot(actual);
 	});
 
-	test(`，`, function ()
+	test(`，`, (t: TestContext) =>
 	{
 		let str = `，`;
 
-		expect(actual.test(`，`)).toStrictEqual(expected.test(str));
-		expect(actual.test(`，`)).toMatchSnapshot();
+		t.assert.strictEqual(actual.test(`，`), expected.test(str));
+		t.assert.snapshot(actual.test(`，`));
 	});
 
 })
@@ -96,7 +103,7 @@ describe(`simple test regex is not break`, () =>
 		/国|國/.source,
 	].forEach(v => _simpleTest001(v));
 
-	function _simpleTest001(expected: string, cb?: (data: {
+	function _simpleTest001(expected: string, cb?: (t: TestContext, data: {
 		expected: string,
 		actual,
 		r1,
@@ -104,36 +111,26 @@ describe(`simple test regex is not break`, () =>
 		ev,
 	}) => any)
 	{
-		it(expected, async function ()
+		it(expected, async function (t: TestContext)
 		{
 			let ev = ParserEventEmitter.create(expected, 'u');
 			ev.resume();
 
 			let actual = ev.getSource(true);
 
-			expect(actual).toStrictEqual(expected);
+			t.assert.strictEqual(actual, expected);
 
 			let r1 = new zhRegExp(expected, 'u');
 			let r2 = new zhRegExp(actual, 'u');
 
-			/*
-			console.dir({
-				actual,
-				r1,
-				r2,
-			});
-			 */
+			t.assert.strictEqual(r1.source, r2.source);
 
-			expect(r1.source)
-				.toStrictEqual(r2.source)
-			;
-
-			expect(actual).toMatchSnapshot();
-			expect(ev).toMatchSnapshot();
+			t.assert.snapshot(actual);
+			t.assert.snapshot(ev);
 
 			if (cb)
 			{
-				await cb({
+				await cb(t, {
 					expected,
 					actual,
 					r1,
@@ -148,28 +145,25 @@ describe(`simple test regex is not break`, () =>
 
 	function _simpleTest002(expected: string)
 	{
-		_simpleTest001(expected, ({
+		_simpleTest001(expected, (t, {
 			expected,
 			actual,
 			r1,
 			r2,
-			ev,
 		}) => {
-			expect(expected).toMatch(r1);
-			expect(expected).toMatch(r2);
-			expect(r1.source).not.toEqual(expected);
-			expect(r2.source).not.toEqual(expected);
+			t.assert.match(expected, r1);
+			t.assert.match(expected, r2);
+			t.assert.notStrictEqual(r1.source, expected);
+			t.assert.notStrictEqual(r2.source, expected);
 
-			expect(actual).toMatchSnapshot();
+			t.assert.snapshot(actual);
 		});
 	}
 
 });
 
-test(`not change`, function ()
+test(`not change`, (t: TestContext) =>
 {
-	//console.log('it:inner', currentTest.title);
-	//console.log('it:inner', currentTest.fullTitle());
 
 	let bool: boolean;
 
@@ -183,6 +177,6 @@ test(`not change`, function ()
 		}
 	});
 
-	expect(bool).toBeFalsy();
-	expect(actual).toMatchSnapshot();
+	t.assert.ok(!bool);
+	t.assert.snapshot(actual);
 });

@@ -81,6 +81,7 @@
     "test:local": "jest --passWithNoTests",
     "test:snapshot": "jest --passWithNoTests -u",
     "test:tsd": "ynpx tsd",
+    "prepublishOnly": "tsx ./test/script/sync-version.ts && git commit -m \"chore: sync version\" ./version.js",
     "npm:publish": "npm publish",
     "preversion": "pnpm run test",
     "postpublish": "pnpm run postpublishOnly:add",

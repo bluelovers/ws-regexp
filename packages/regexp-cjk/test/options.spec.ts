@@ -1,7 +1,9 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import zhRegExp from '../index';
 import { SymDefaults } from '../lib/core';
 
-test(`defaultFlags`, () =>
+test(`defaultFlags`, (t: TestContext) =>
 {
 
 	const flags = 'u';
@@ -13,15 +15,14 @@ test(`defaultFlags`, () =>
 	let actual = new ro(/k/).flags;
 	let expected = flags;
 
-	expect(actual).toStrictEqual(expected);
-	//expect(actual).toBeInstanceOf(Date);
-	expect(actual).toMatchSnapshot();
+	t.assert.strictEqual(actual, expected);
+	t.assert.snapshot(actual);
 
-	expect(new ro(/k/)).toMatchSnapshot();
+	t.assert.snapshot(new ro(/k/));
 
 });
 
-test(`當 flags != '' 時 使用 flags`, () =>
+test(`當 flags != '' 時 使用 flags`, (t: TestContext) =>
 {
 
 	const flags = 'u';
@@ -33,15 +34,14 @@ test(`當 flags != '' 時 使用 flags`, () =>
 	let actual = new ro(/k/, 'g').flags;
 	let expected = 'g';
 
-	expect(actual).toStrictEqual(expected);
-	//expect(actual).toBeInstanceOf(Date);
-	expect(actual).toMatchSnapshot();
+	t.assert.strictEqual(actual, expected);
+	t.assert.snapshot(actual);
 
-	expect(new ro(/k/, 'g')).toMatchSnapshot();
+	t.assert.snapshot(new ro(/k/, 'g'));
 
 });
 
-test(`當 flags = '' 時 使用 defaultFlags`, () =>
+test(`當 flags = '' 時 使用 defaultFlags`, (t: TestContext) =>
 {
 
 	const flags = 'u';
@@ -55,16 +55,15 @@ test(`當 flags = '' 時 使用 defaultFlags`, () =>
 	let actual = r.flags;
 	let expected = flags;
 
-	expect(actual).toStrictEqual(expected);
-	//expect(actual).toBeInstanceOf(Date);
-	expect(actual).toMatchSnapshot();
+	t.assert.strictEqual(actual, expected);
+	t.assert.snapshot(actual);
 
-	expect(r).toMatchSnapshot();
-	expect(r).toBeInstanceOf(zhRegExp);
+	t.assert.snapshot(r);
+	t.assert.ok(r instanceof zhRegExp);
 
 });
 
-test(`當使用於 zhRegExp.use 內時 自動將 flags 轉換為 defaultFlags`, () =>
+test(`當使用於 zhRegExp.use 內時 自動將 flags 轉換為 defaultFlags`, (t: TestContext) =>
 {
 
 	const flags = 'u';
@@ -76,10 +75,8 @@ test(`當使用於 zhRegExp.use 內時 自動將 flags 轉換為 defaultFlags`, 
 	let actual = ro[SymDefaults];
 	let expected = flags;
 
-	expect(actual.defaultFlags).toStrictEqual(expected);
-	expect(actual.flags).toBeUndefined();
-
-	//expect(actual).toBeInstanceOf(Date);
-	expect(actual).toMatchSnapshot();
+	t.assert.strictEqual(actual.defaultFlags, expected);
+	t.assert.strictEqual(actual.flags, undefined);
+	t.assert.snapshot(actual);
 
 });
