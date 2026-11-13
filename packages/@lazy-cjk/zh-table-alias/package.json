@@ -89,6 +89,9 @@
     "ts-type": "^3.0.13",
     "tslib": ">=2"
   },
+  "devDependencies": {
+    "@lazy-cjk/sort": "^1.0.75"
+  },
   "publishConfig": {
     "access": "public"
   },
