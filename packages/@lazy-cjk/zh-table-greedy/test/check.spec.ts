@@ -1,10 +1,10 @@
 // @ts-ignore
 import { _greedyTableCacheRegexp } from '../lib/table/re.ts';
 import { reToStringList } from '../lib/util';
-import { _re_cjk_conv } from 'regexp-cjk/lib/util';
+import { _re_cjk_conv_for_regexp_cjk } from 'regexp-helper/lib/cjk-conv';
 import { _greedyTableCacheTest } from '../lib/table.js';
 
-const reTest = _re_cjk_conv('u');
+const reTest = _re_cjk_conv_for_regexp_cjk('u');
 
 describe(`validate char of map`, () =>
 {
