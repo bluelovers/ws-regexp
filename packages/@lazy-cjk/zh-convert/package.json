@@ -84,7 +84,8 @@
     "uni-string": "^2.0.7"
   },
   "devDependencies": {
-    "@git-lazy/spawn": "^2.0.3"
+    "@git-lazy/spawn": "^2.0.3",
+    "@lazy-cjk/zh-convert-table": "^1.0.29"
   },
   "publishConfig": {
     "access": "public"
