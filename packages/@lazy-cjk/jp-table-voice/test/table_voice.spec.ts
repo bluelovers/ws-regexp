@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, it, test, type TestContext } from 'node:test';
 import { table_voice, ITableVoiceKeys, getVoiceAll, EnumTableVoice, toVoice01, toVoice02, toVoice03 } from '..';
 import { array_unique } from 'array-hyper-unique';
 
@@ -12,39 +14,39 @@ describe(`table_voice_keys`, () =>
 			const len = arr.length;
 
 			// @ts-ignore
-			it(`${char}.length 1 ~ 3`, function ()
+			it(`${char}.length 1 ~ 3`, function (t: TestContext)
 			{
-				expect(Array.isArray(arr)).toBeTruthy();
-				expect(arr.length).toBeGreaterThan(1);
-				expect(arr.length).toBeLessThanOrEqual(3);
+				t.assert.ok(Array.isArray(arr));
+				t.assert.ok(arr.length > 1);
+				t.assert.ok(arr.length <= 3);
 
 				let actual = arr[EnumTableVoice['01']];
 				let expected = toVoice01(char);
 
-				expect(actual).toStrictEqual(expected)
+				t.assert.strictEqual(actual, expected);
 
-				expect(array_unique(arr)).toHaveLength(len)
+				t.assert.strictEqual(array_unique(arr).length, len);
 
-				expect(actual).toMatchSnapshot();
-				expect(arr).toMatchSnapshot();
+				t.assert.snapshot(actual);
+				t.assert.snapshot(arr);
 			});
 
-			it(`${char} 01`, function ()
+			it(`${char} 01`, function (t: TestContext)
 			{
-				expect(toVoice01(char)).toStrictEqual(getVoiceAll(char)[EnumTableVoice['01']]);
-				expect(EnumTableVoice['01']).toStrictEqual(0)
+				t.assert.strictEqual(toVoice01(char), getVoiceAll(char)[EnumTableVoice['01']]);
+				t.assert.strictEqual(EnumTableVoice['01'], 0);
 			});
 
-			it(`${char} 02`, function ()
+			it(`${char} 02`, function (t: TestContext)
 			{
-				expect(toVoice02(char)).toStrictEqual(getVoiceAll(char)[EnumTableVoice['02']]);
-				expect(EnumTableVoice['02']).toStrictEqual(1)
+				t.assert.strictEqual(toVoice02(char), getVoiceAll(char)[EnumTableVoice['02']]);
+				t.assert.strictEqual(EnumTableVoice['02'], 1);
 			});
 
-			it(`${char} 03`, function ()
+			it(`${char} 03`, function (t: TestContext)
 			{
-				expect(toVoice03(char)).toStrictEqual(getVoiceAll(char)[EnumTableVoice['03']]);
-				expect(EnumTableVoice['03']).toStrictEqual(2)
+				t.assert.strictEqual(toVoice03(char), getVoiceAll(char)[EnumTableVoice['03']]);
+				t.assert.strictEqual(EnumTableVoice['03'], 2);
 			});
 
 		})
@@ -55,18 +57,16 @@ describe(`table_voice_keys`, () =>
 describe(`getVoice`, () =>
 {
 
-	test(`か`, () =>
+	test(`か`, (t: TestContext) =>
 	{
 		let char = 'か';
 
 		let actual = getVoiceAll(char);
 
-		expect(toVoice01(char)).toStrictEqual(char);
-		expect(toVoice02(char)).toStrictEqual('が');
-		expect(toVoice03(char)).toBeUndefined();
-
-		//expect(actual).toBeInstanceOf(Date);
-		expect(actual).toMatchSnapshot();
+		t.assert.strictEqual(toVoice01(char), char);
+		t.assert.strictEqual(toVoice02(char), 'が');
+		t.assert.strictEqual(toVoice03(char), undefined);
+		t.assert.snapshot(actual);
 
 	});
 
@@ -75,24 +75,24 @@ describe(`getVoice`, () =>
 describe(`throw error`, () =>
 {
 
-	test(`null`, () =>
+	test(`null`, (t: TestContext) =>
 	{
-		expect(() => toVoice01(null)).toThrow();
+		t.assert.throws(() => toVoice01(null));
 	});
 
-	test(`undefined`, () =>
+	test(`undefined`, (t: TestContext) =>
 	{
-		expect(() => toVoice01(void 0)).toThrow();
+		t.assert.throws(() => toVoice01(void 0));
 	});
 
-	test(`empty text`, () =>
+	test(`empty text`, (t: TestContext) =>
 	{
-		expect(() => toVoice01('')).toThrow();
+		t.assert.throws(() => toVoice01(''));
 	});
 
-	test(`k`, () =>
+	test(`k`, (t: TestContext) =>
 	{
-		expect(() => toVoice01('k')).not.toThrow();
+		t.assert.doesNotThrow(() => toVoice01('k'));
 	});
 
 })

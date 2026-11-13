@@ -1,0 +1,1026 @@
+exports[`getVoice > か 1`] = `
+[
+  "か",
+  "が"
+]
+`;
+
+exports[`table_voice_keys > か.length 1 ~ 3 1`] = `
+"か"
+`;
+
+exports[`table_voice_keys > か.length 1 ~ 3 2`] = `
+[
+  "か",
+  "が"
+]
+`;
+
+exports[`table_voice_keys > が.length 1 ~ 3 1`] = `
+"か"
+`;
+
+exports[`table_voice_keys > が.length 1 ~ 3 2`] = `
+[
+  "か",
+  "が"
+]
+`;
+
+exports[`table_voice_keys > き.length 1 ~ 3 1`] = `
+"き"
+`;
+
+exports[`table_voice_keys > き.length 1 ~ 3 2`] = `
+[
+  "き",
+  "ぎ"
+]
+`;
+
+exports[`table_voice_keys > ぎ.length 1 ~ 3 1`] = `
+"き"
+`;
+
+exports[`table_voice_keys > ぎ.length 1 ~ 3 2`] = `
+[
+  "き",
+  "ぎ"
+]
+`;
+
+exports[`table_voice_keys > く.length 1 ~ 3 1`] = `
+"く"
+`;
+
+exports[`table_voice_keys > く.length 1 ~ 3 2`] = `
+[
+  "く",
+  "ぐ"
+]
+`;
+
+exports[`table_voice_keys > ぐ.length 1 ~ 3 1`] = `
+"く"
+`;
+
+exports[`table_voice_keys > ぐ.length 1 ~ 3 2`] = `
+[
+  "く",
+  "ぐ"
+]
+`;
+
+exports[`table_voice_keys > け.length 1 ~ 3 1`] = `
+"け"
+`;
+
+exports[`table_voice_keys > け.length 1 ~ 3 2`] = `
+[
+  "け",
+  "げ"
+]
+`;
+
+exports[`table_voice_keys > げ.length 1 ~ 3 1`] = `
+"け"
+`;
+
+exports[`table_voice_keys > げ.length 1 ~ 3 2`] = `
+[
+  "け",
+  "げ"
+]
+`;
+
+exports[`table_voice_keys > こ.length 1 ~ 3 1`] = `
+"こ"
+`;
+
+exports[`table_voice_keys > こ.length 1 ~ 3 2`] = `
+[
+  "こ",
+  "ご"
+]
+`;
+
+exports[`table_voice_keys > ご.length 1 ~ 3 1`] = `
+"こ"
+`;
+
+exports[`table_voice_keys > ご.length 1 ~ 3 2`] = `
+[
+  "こ",
+  "ご"
+]
+`;
+
+exports[`table_voice_keys > さ.length 1 ~ 3 1`] = `
+"さ"
+`;
+
+exports[`table_voice_keys > さ.length 1 ~ 3 2`] = `
+[
+  "さ",
+  "ざ"
+]
+`;
+
+exports[`table_voice_keys > ざ.length 1 ~ 3 1`] = `
+"さ"
+`;
+
+exports[`table_voice_keys > ざ.length 1 ~ 3 2`] = `
+[
+  "さ",
+  "ざ"
+]
+`;
+
+exports[`table_voice_keys > し.length 1 ~ 3 1`] = `
+"し"
+`;
+
+exports[`table_voice_keys > し.length 1 ~ 3 2`] = `
+[
+  "し",
+  "じ"
+]
+`;
+
+exports[`table_voice_keys > じ.length 1 ~ 3 1`] = `
+"し"
+`;
+
+exports[`table_voice_keys > じ.length 1 ~ 3 2`] = `
+[
+  "し",
+  "じ"
+]
+`;
+
+exports[`table_voice_keys > す.length 1 ~ 3 1`] = `
+"す"
+`;
+
+exports[`table_voice_keys > す.length 1 ~ 3 2`] = `
+[
+  "す",
+  "ず"
+]
+`;
+
+exports[`table_voice_keys > ず.length 1 ~ 3 1`] = `
+"す"
+`;
+
+exports[`table_voice_keys > ず.length 1 ~ 3 2`] = `
+[
+  "す",
+  "ず"
+]
+`;
+
+exports[`table_voice_keys > せ.length 1 ~ 3 1`] = `
+"せ"
+`;
+
+exports[`table_voice_keys > せ.length 1 ~ 3 2`] = `
+[
+  "せ",
+  "ぜ"
+]
+`;
+
+exports[`table_voice_keys > ぜ.length 1 ~ 3 1`] = `
+"せ"
+`;
+
+exports[`table_voice_keys > ぜ.length 1 ~ 3 2`] = `
+[
+  "せ",
+  "ぜ"
+]
+`;
+
+exports[`table_voice_keys > そ.length 1 ~ 3 1`] = `
+"そ"
+`;
+
+exports[`table_voice_keys > そ.length 1 ~ 3 2`] = `
+[
+  "そ",
+  "ぞ"
+]
+`;
+
+exports[`table_voice_keys > ぞ.length 1 ~ 3 1`] = `
+"そ"
+`;
+
+exports[`table_voice_keys > ぞ.length 1 ~ 3 2`] = `
+[
+  "そ",
+  "ぞ"
+]
+`;
+
+exports[`table_voice_keys > た.length 1 ~ 3 1`] = `
+"た"
+`;
+
+exports[`table_voice_keys > た.length 1 ~ 3 2`] = `
+[
+  "た",
+  "だ"
+]
+`;
+
+exports[`table_voice_keys > だ.length 1 ~ 3 1`] = `
+"た"
+`;
+
+exports[`table_voice_keys > だ.length 1 ~ 3 2`] = `
+[
+  "た",
+  "だ"
+]
+`;
+
+exports[`table_voice_keys > ち.length 1 ~ 3 1`] = `
+"ち"
+`;
+
+exports[`table_voice_keys > ち.length 1 ~ 3 2`] = `
+[
+  "ち",
+  "ぢ"
+]
+`;
+
+exports[`table_voice_keys > ぢ.length 1 ~ 3 1`] = `
+"ち"
+`;
+
+exports[`table_voice_keys > ぢ.length 1 ~ 3 2`] = `
+[
+  "ち",
+  "ぢ"
+]
+`;
+
+exports[`table_voice_keys > つ.length 1 ~ 3 1`] = `
+"つ"
+`;
+
+exports[`table_voice_keys > つ.length 1 ~ 3 2`] = `
+[
+  "つ",
+  "づ"
+]
+`;
+
+exports[`table_voice_keys > づ.length 1 ~ 3 1`] = `
+"つ"
+`;
+
+exports[`table_voice_keys > づ.length 1 ~ 3 2`] = `
+[
+  "つ",
+  "づ"
+]
+`;
+
+exports[`table_voice_keys > て.length 1 ~ 3 1`] = `
+"て"
+`;
+
+exports[`table_voice_keys > て.length 1 ~ 3 2`] = `
+[
+  "て",
+  "で"
+]
+`;
+
+exports[`table_voice_keys > で.length 1 ~ 3 1`] = `
+"て"
+`;
+
+exports[`table_voice_keys > で.length 1 ~ 3 2`] = `
+[
+  "て",
+  "で"
+]
+`;
+
+exports[`table_voice_keys > と.length 1 ~ 3 1`] = `
+"と"
+`;
+
+exports[`table_voice_keys > と.length 1 ~ 3 2`] = `
+[
+  "と",
+  "ど"
+]
+`;
+
+exports[`table_voice_keys > ど.length 1 ~ 3 1`] = `
+"と"
+`;
+
+exports[`table_voice_keys > ど.length 1 ~ 3 2`] = `
+[
+  "と",
+  "ど"
+]
+`;
+
+exports[`table_voice_keys > は.length 1 ~ 3 1`] = `
+"は"
+`;
+
+exports[`table_voice_keys > は.length 1 ~ 3 2`] = `
+[
+  "は",
+  "ば",
+  "ぱ"
+]
+`;
+
+exports[`table_voice_keys > ば.length 1 ~ 3 1`] = `
+"は"
+`;
+
+exports[`table_voice_keys > ば.length 1 ~ 3 2`] = `
+[
+  "は",
+  "ば",
+  "ぱ"
+]
+`;
+
+exports[`table_voice_keys > ぱ.length 1 ~ 3 1`] = `
+"は"
+`;
+
+exports[`table_voice_keys > ぱ.length 1 ~ 3 2`] = `
+[
+  "は",
+  "ば",
+  "ぱ"
+]
+`;
+
+exports[`table_voice_keys > ひ.length 1 ~ 3 1`] = `
+"ひ"
+`;
+
+exports[`table_voice_keys > ひ.length 1 ~ 3 2`] = `
+[
+  "ひ",
+  "び",
+  "ぴ"
+]
+`;
+
+exports[`table_voice_keys > び.length 1 ~ 3 1`] = `
+"ひ"
+`;
+
+exports[`table_voice_keys > び.length 1 ~ 3 2`] = `
+[
+  "ひ",
+  "び",
+  "ぴ"
+]
+`;
+
+exports[`table_voice_keys > ぴ.length 1 ~ 3 1`] = `
+"ひ"
+`;
+
+exports[`table_voice_keys > ぴ.length 1 ~ 3 2`] = `
+[
+  "ひ",
+  "び",
+  "ぴ"
+]
+`;
+
+exports[`table_voice_keys > ふ.length 1 ~ 3 1`] = `
+"ふ"
+`;
+
+exports[`table_voice_keys > ふ.length 1 ~ 3 2`] = `
+[
+  "ふ",
+  "ぶ",
+  "ぷ"
+]
+`;
+
+exports[`table_voice_keys > ぶ.length 1 ~ 3 1`] = `
+"ふ"
+`;
+
+exports[`table_voice_keys > ぶ.length 1 ~ 3 2`] = `
+[
+  "ふ",
+  "ぶ",
+  "ぷ"
+]
+`;
+
+exports[`table_voice_keys > ぷ.length 1 ~ 3 1`] = `
+"ふ"
+`;
+
+exports[`table_voice_keys > ぷ.length 1 ~ 3 2`] = `
+[
+  "ふ",
+  "ぶ",
+  "ぷ"
+]
+`;
+
+exports[`table_voice_keys > へ.length 1 ~ 3 1`] = `
+"へ"
+`;
+
+exports[`table_voice_keys > へ.length 1 ~ 3 2`] = `
+[
+  "へ",
+  "べ",
+  "ぺ"
+]
+`;
+
+exports[`table_voice_keys > べ.length 1 ~ 3 1`] = `
+"へ"
+`;
+
+exports[`table_voice_keys > べ.length 1 ~ 3 2`] = `
+[
+  "へ",
+  "べ",
+  "ぺ"
+]
+`;
+
+exports[`table_voice_keys > ぺ.length 1 ~ 3 1`] = `
+"へ"
+`;
+
+exports[`table_voice_keys > ぺ.length 1 ~ 3 2`] = `
+[
+  "へ",
+  "べ",
+  "ぺ"
+]
+`;
+
+exports[`table_voice_keys > ほ.length 1 ~ 3 1`] = `
+"ほ"
+`;
+
+exports[`table_voice_keys > ほ.length 1 ~ 3 2`] = `
+[
+  "ほ",
+  "ぼ",
+  "ぽ"
+]
+`;
+
+exports[`table_voice_keys > ぼ.length 1 ~ 3 1`] = `
+"ほ"
+`;
+
+exports[`table_voice_keys > ぼ.length 1 ~ 3 2`] = `
+[
+  "ほ",
+  "ぼ",
+  "ぽ"
+]
+`;
+
+exports[`table_voice_keys > ぽ.length 1 ~ 3 1`] = `
+"ほ"
+`;
+
+exports[`table_voice_keys > ぽ.length 1 ~ 3 2`] = `
+[
+  "ほ",
+  "ぼ",
+  "ぽ"
+]
+`;
+
+exports[`table_voice_keys > カ.length 1 ~ 3 1`] = `
+"カ"
+`;
+
+exports[`table_voice_keys > カ.length 1 ~ 3 2`] = `
+[
+  "カ",
+  "ガ"
+]
+`;
+
+exports[`table_voice_keys > ガ.length 1 ~ 3 1`] = `
+"カ"
+`;
+
+exports[`table_voice_keys > ガ.length 1 ~ 3 2`] = `
+[
+  "カ",
+  "ガ"
+]
+`;
+
+exports[`table_voice_keys > キ.length 1 ~ 3 1`] = `
+"キ"
+`;
+
+exports[`table_voice_keys > キ.length 1 ~ 3 2`] = `
+[
+  "キ",
+  "ギ"
+]
+`;
+
+exports[`table_voice_keys > ギ.length 1 ~ 3 1`] = `
+"キ"
+`;
+
+exports[`table_voice_keys > ギ.length 1 ~ 3 2`] = `
+[
+  "キ",
+  "ギ"
+]
+`;
+
+exports[`table_voice_keys > ク.length 1 ~ 3 1`] = `
+"ク"
+`;
+
+exports[`table_voice_keys > ク.length 1 ~ 3 2`] = `
+[
+  "ク",
+  "グ"
+]
+`;
+
+exports[`table_voice_keys > グ.length 1 ~ 3 1`] = `
+"ク"
+`;
+
+exports[`table_voice_keys > グ.length 1 ~ 3 2`] = `
+[
+  "ク",
+  "グ"
+]
+`;
+
+exports[`table_voice_keys > ケ.length 1 ~ 3 1`] = `
+"ケ"
+`;
+
+exports[`table_voice_keys > ケ.length 1 ~ 3 2`] = `
+[
+  "ケ",
+  "ゲ"
+]
+`;
+
+exports[`table_voice_keys > ゲ.length 1 ~ 3 1`] = `
+"ケ"
+`;
+
+exports[`table_voice_keys > ゲ.length 1 ~ 3 2`] = `
+[
+  "ケ",
+  "ゲ"
+]
+`;
+
+exports[`table_voice_keys > コ.length 1 ~ 3 1`] = `
+"コ"
+`;
+
+exports[`table_voice_keys > コ.length 1 ~ 3 2`] = `
+[
+  "コ",
+  "ゴ"
+]
+`;
+
+exports[`table_voice_keys > ゴ.length 1 ~ 3 1`] = `
+"コ"
+`;
+
+exports[`table_voice_keys > ゴ.length 1 ~ 3 2`] = `
+[
+  "コ",
+  "ゴ"
+]
+`;
+
+exports[`table_voice_keys > サ.length 1 ~ 3 1`] = `
+"サ"
+`;
+
+exports[`table_voice_keys > サ.length 1 ~ 3 2`] = `
+[
+  "サ",
+  "ザ"
+]
+`;
+
+exports[`table_voice_keys > ザ.length 1 ~ 3 1`] = `
+"サ"
+`;
+
+exports[`table_voice_keys > ザ.length 1 ~ 3 2`] = `
+[
+  "サ",
+  "ザ"
+]
+`;
+
+exports[`table_voice_keys > シ.length 1 ~ 3 1`] = `
+"シ"
+`;
+
+exports[`table_voice_keys > シ.length 1 ~ 3 2`] = `
+[
+  "シ",
+  "ジ"
+]
+`;
+
+exports[`table_voice_keys > ジ.length 1 ~ 3 1`] = `
+"シ"
+`;
+
+exports[`table_voice_keys > ジ.length 1 ~ 3 2`] = `
+[
+  "シ",
+  "ジ"
+]
+`;
+
+exports[`table_voice_keys > ス.length 1 ~ 3 1`] = `
+"ス"
+`;
+
+exports[`table_voice_keys > ス.length 1 ~ 3 2`] = `
+[
+  "ス",
+  "ズ"
+]
+`;
+
+exports[`table_voice_keys > ズ.length 1 ~ 3 1`] = `
+"ス"
+`;
+
+exports[`table_voice_keys > ズ.length 1 ~ 3 2`] = `
+[
+  "ス",
+  "ズ"
+]
+`;
+
+exports[`table_voice_keys > セ.length 1 ~ 3 1`] = `
+"セ"
+`;
+
+exports[`table_voice_keys > セ.length 1 ~ 3 2`] = `
+[
+  "セ",
+  "ゼ"
+]
+`;
+
+exports[`table_voice_keys > ゼ.length 1 ~ 3 1`] = `
+"セ"
+`;
+
+exports[`table_voice_keys > ゼ.length 1 ~ 3 2`] = `
+[
+  "セ",
+  "ゼ"
+]
+`;
+
+exports[`table_voice_keys > ソ.length 1 ~ 3 1`] = `
+"ソ"
+`;
+
+exports[`table_voice_keys > ソ.length 1 ~ 3 2`] = `
+[
+  "ソ",
+  "ゾ"
+]
+`;
+
+exports[`table_voice_keys > ゾ.length 1 ~ 3 1`] = `
+"ソ"
+`;
+
+exports[`table_voice_keys > ゾ.length 1 ~ 3 2`] = `
+[
+  "ソ",
+  "ゾ"
+]
+`;
+
+exports[`table_voice_keys > タ.length 1 ~ 3 1`] = `
+"タ"
+`;
+
+exports[`table_voice_keys > タ.length 1 ~ 3 2`] = `
+[
+  "タ",
+  "ダ"
+]
+`;
+
+exports[`table_voice_keys > ダ.length 1 ~ 3 1`] = `
+"タ"
+`;
+
+exports[`table_voice_keys > ダ.length 1 ~ 3 2`] = `
+[
+  "タ",
+  "ダ"
+]
+`;
+
+exports[`table_voice_keys > チ.length 1 ~ 3 1`] = `
+"チ"
+`;
+
+exports[`table_voice_keys > チ.length 1 ~ 3 2`] = `
+[
+  "チ",
+  "ヂ"
+]
+`;
+
+exports[`table_voice_keys > ヂ.length 1 ~ 3 1`] = `
+"チ"
+`;
+
+exports[`table_voice_keys > ヂ.length 1 ~ 3 2`] = `
+[
+  "チ",
+  "ヂ"
+]
+`;
+
+exports[`table_voice_keys > ツ.length 1 ~ 3 1`] = `
+"ツ"
+`;
+
+exports[`table_voice_keys > ツ.length 1 ~ 3 2`] = `
+[
+  "ツ",
+  "ヅ"
+]
+`;
+
+exports[`table_voice_keys > ヅ.length 1 ~ 3 1`] = `
+"ツ"
+`;
+
+exports[`table_voice_keys > ヅ.length 1 ~ 3 2`] = `
+[
+  "ツ",
+  "ヅ"
+]
+`;
+
+exports[`table_voice_keys > テ.length 1 ~ 3 1`] = `
+"テ"
+`;
+
+exports[`table_voice_keys > テ.length 1 ~ 3 2`] = `
+[
+  "テ",
+  "デ"
+]
+`;
+
+exports[`table_voice_keys > デ.length 1 ~ 3 1`] = `
+"テ"
+`;
+
+exports[`table_voice_keys > デ.length 1 ~ 3 2`] = `
+[
+  "テ",
+  "デ"
+]
+`;
+
+exports[`table_voice_keys > ト.length 1 ~ 3 1`] = `
+"ト"
+`;
+
+exports[`table_voice_keys > ト.length 1 ~ 3 2`] = `
+[
+  "ト",
+  "ド"
+]
+`;
+
+exports[`table_voice_keys > ド.length 1 ~ 3 1`] = `
+"ト"
+`;
+
+exports[`table_voice_keys > ド.length 1 ~ 3 2`] = `
+[
+  "ト",
+  "ド"
+]
+`;
+
+exports[`table_voice_keys > ハ.length 1 ~ 3 1`] = `
+"ハ"
+`;
+
+exports[`table_voice_keys > ハ.length 1 ~ 3 2`] = `
+[
+  "ハ",
+  "バ",
+  "パ"
+]
+`;
+
+exports[`table_voice_keys > バ.length 1 ~ 3 1`] = `
+"ハ"
+`;
+
+exports[`table_voice_keys > バ.length 1 ~ 3 2`] = `
+[
+  "ハ",
+  "バ",
+  "パ"
+]
+`;
+
+exports[`table_voice_keys > パ.length 1 ~ 3 1`] = `
+"ハ"
+`;
+
+exports[`table_voice_keys > パ.length 1 ~ 3 2`] = `
+[
+  "ハ",
+  "バ",
+  "パ"
+]
+`;
+
+exports[`table_voice_keys > ヒ.length 1 ~ 3 1`] = `
+"ヒ"
+`;
+
+exports[`table_voice_keys > ヒ.length 1 ~ 3 2`] = `
+[
+  "ヒ",
+  "ビ",
+  "ピ"
+]
+`;
+
+exports[`table_voice_keys > ビ.length 1 ~ 3 1`] = `
+"ヒ"
+`;
+
+exports[`table_voice_keys > ビ.length 1 ~ 3 2`] = `
+[
+  "ヒ",
+  "ビ",
+  "ピ"
+]
+`;
+
+exports[`table_voice_keys > ピ.length 1 ~ 3 1`] = `
+"ヒ"
+`;
+
+exports[`table_voice_keys > ピ.length 1 ~ 3 2`] = `
+[
+  "ヒ",
+  "ビ",
+  "ピ"
+]
+`;
+
+exports[`table_voice_keys > フ.length 1 ~ 3 1`] = `
+"フ"
+`;
+
+exports[`table_voice_keys > フ.length 1 ~ 3 2`] = `
+[
+  "フ",
+  "ブ",
+  "プ"
+]
+`;
+
+exports[`table_voice_keys > ブ.length 1 ~ 3 1`] = `
+"フ"
+`;
+
+exports[`table_voice_keys > ブ.length 1 ~ 3 2`] = `
+[
+  "フ",
+  "ブ",
+  "プ"
+]
+`;
+
+exports[`table_voice_keys > プ.length 1 ~ 3 1`] = `
+"フ"
+`;
+
+exports[`table_voice_keys > プ.length 1 ~ 3 2`] = `
+[
+  "フ",
+  "ブ",
+  "プ"
+]
+`;
+
+exports[`table_voice_keys > ヘ.length 1 ~ 3 1`] = `
+"ヘ"
+`;
+
+exports[`table_voice_keys > ヘ.length 1 ~ 3 2`] = `
+[
+  "ヘ",
+  "ベ",
+  "ペ"
+]
+`;
+
+exports[`table_voice_keys > ベ.length 1 ~ 3 1`] = `
+"ヘ"
+`;
+
+exports[`table_voice_keys > ベ.length 1 ~ 3 2`] = `
+[
+  "ヘ",
+  "ベ",
+  "ペ"
+]
+`;
+
+exports[`table_voice_keys > ペ.length 1 ~ 3 1`] = `
+"ヘ"
+`;
+
+exports[`table_voice_keys > ペ.length 1 ~ 3 2`] = `
+[
+  "ヘ",
+  "ベ",
+  "ペ"
+]
+`;
+
+exports[`table_voice_keys > ホ.length 1 ~ 3 1`] = `
+"ホ"
+`;
+
+exports[`table_voice_keys > ホ.length 1 ~ 3 2`] = `
+[
+  "ホ",
+  "ボ",
+  "ポ"
+]
+`;
+
+exports[`table_voice_keys > ボ.length 1 ~ 3 1`] = `
+"ホ"
+`;
+
+exports[`table_voice_keys > ボ.length 1 ~ 3 2`] = `
+[
+  "ホ",
+  "ボ",
+  "ポ"
+]
+`;
+
+exports[`table_voice_keys > ポ.length 1 ~ 3 1`] = `
+"ホ"
+`;
+
+exports[`table_voice_keys > ポ.length 1 ~ 3 2`] = `
+[
+  "ホ",
+  "ボ",
+  "ポ"
+]
+`;
