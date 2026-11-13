@@ -21,13 +21,13 @@ function safeStringify(obj) {
 
 snapshot.setDefaultSnapshotSerializers([safeStringify]);
 
-snapshot.setDefaultSnapshotSerializers([
-  (val) => inspect(val, {
-    depth: Infinity,
-    compact: false,
-    sorted: true,
-  })
-]);
+// snapshot.setDefaultSnapshotSerializers([
+//   (val) => inspect(val, {
+//     depth: Infinity,
+//     compact: false,
+//     sorted: true,
+//   })
+// ]);
 
 test(`parsePattern`, (t: TestContext) =>
 {
