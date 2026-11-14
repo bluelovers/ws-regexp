@@ -7,7 +7,7 @@ import { Trie } from './lib/trie';
  */
 export declare function regexgen(inputs: string[], flags?: string): RegExp;
 export declare namespace regexgen {
-    var Trie: typeof import("./lib/trie").Trie;
+    var Trie: typeof import(".").Trie;
 }
 export { Trie };
 export default regexgen;

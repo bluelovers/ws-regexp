@@ -37,6 +37,9 @@
     "test:node:bin": "tsx --test --test-update-snapshots --",
     "test:node:bin:coverage": "node --run test:node:bin -- --experimental-test-coverage --",
     "test:snapshot": "pnpm run test -u",
+    "test:tsc": "tsc --noEmit & echo Type checking completed (main)",
+    "test:tsc:all": "node --run test:tsc && node --run test:tsc:sub",
+    "test:tsc:sub": "cd test && tsc --noEmit & echo Type checking completed (test)",
     "test:tsd": "ynpx tsd",
     "npm:publish": "npm publish",
     "npm:publish:lerna": "npx lerna publish --yes --cd-version patch",
@@ -48,11 +51,11 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "array-hyper-unique": "^2.1.8",
-    "emoji-regex": "^10.6.0",
+    "array-hyper-unique": "^2.1.10",
+    "emoji-regex": "^11.0.0",
     "regexpp2": "^1.3.38",
     "tslib": ">=2",
-    "uni-string": "^2.0.7"
+    "uni-string": "^2.0.10"
   },
   "devDependencies": {
     "@types/emoji-regex": "^8.0.0"

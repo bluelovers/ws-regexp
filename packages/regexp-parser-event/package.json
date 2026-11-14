@@ -36,9 +36,15 @@
     "test:jest": "jest --passWithNoTests",
     "test:jest:coverage": "pnpm run test:jest -- --coverage",
     "test:jest:snapshot": "pnpm run test:jest -- -u",
-    "test:local": "jest",
-    "test:regexp": "yt ws run --scope regexp-cjk test:local",
+    "test:local": "node --run test:node",
+    "test:node": "node --run test:node:bin -- **/*.node-spec.ts **/*.node-test.ts **/*.spec.ts **/*.test.ts",
+    "test:node:bin": "tsx --test --test-update-snapshots --",
+    "test:node:bin:coverage": "node --run test:node:bin -- --experimental-test-coverage --",
+    "test:regexp": "pnpm run --filter regexp-cjk test:local",
     "test:snapshot": "pnpm run test -u",
+    "test:tsc": "tsc --noEmit & echo Type checking completed (main)",
+    "test:tsc:all": "node --run test:tsc && node --run test:tsc:sub",
+    "test:tsc:sub": "cd test && tsc --noEmit & echo Type checking completed (test)",
     "test:tsd": "ynpx tsd",
     "npm:publish": "npm publish",
     "npm:publish:lerna": "npx lerna publish --yes --cd-version patch",
@@ -51,10 +57,10 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "array-hyper-unique": "^2.1.8",
+    "array-hyper-unique": "^2.1.10",
     "regexp-parser-literal": "^1.1.43",
     "regexpp2": "^1.3.38",
-    "ts-type": "^3.0.13",
+    "ts-type": "^3.0.19",
     "tslib": ">=2"
   },
   "devDependencies": {

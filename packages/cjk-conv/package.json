@@ -62,11 +62,18 @@
     "test": "test"
   },
   "scripts": {
+    "coverage": "pnpm run test --coverage",
     "pretest": "pnpm run check",
     "test": "jest",
     "test:jest": "jest --passWithNoTests",
     "test:jest:snapshot": "pnpm run test:jest -- -u",
+    "test:node": "node --run test:node:bin -- **/*.node-spec.ts **/*.node-test.ts **/*.spec.ts **/*.test.ts",
+    "test:node:bin": "tsx --test --test-update-snapshots --",
+    "test:node:bin:coverage": "node --run test:node:bin -- --experimental-test-coverage --",
     "test:snapshot": "pnpm run test -u",
+    "test:tsc": "tsc --noEmit & echo Type checking completed (main)",
+    "test:tsc:all": "node --run test:tsc && node --run test:tsc:sub",
+    "test:tsc:sub": "cd test && tsc --noEmit & echo Type checking completed (test)",
     "test:tsd": "ynpx tsd",
     "build-table": "pnpm --filter @lazy-cjk/zh-convert-table run build && pnpm --filter @lazy-cjk/zh-table-alias run build && pnpm --filter @lazy-cjk/zh-convert run build && pnpm --filter @lazy-cjk/zh-table-greedy run build && pnpm --filter @lazy-cjk/static-build-zh-convert run build",
     "build-table:commit": "pnpm --filter @lazy-cjk/zh-convert-table run build:commit && pnpm --filter @lazy-cjk/zh-table-alias run build:commit && pnpm --filter @lazy-cjk/zh-convert run build:commit && pnpm --filter @lazy-cjk/zh-table-greedy run build:commit && pnpm --filter @lazy-cjk/static-build-zh-convert run build:commit",
@@ -82,7 +89,8 @@
     "check:list": "tsx ./test/list.ts",
     "ncu": "yarn-tool ncu -u",
     "precommit": "pnpm run build-table",
-    "sort-package-json": "yarn-tool sort"
+    "sort-package-json": "yarn-tool sort",
+    "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
     "@lazy-cjk/jp-table-alias": "^1.0.50",
@@ -97,8 +105,9 @@
     "@lazy-cjk/zh-table-alias": "^1.0.72",
     "@lazy-cjk/zh-table-greedy": "^1.0.97",
     "@lazy-cjk/zh-table-list": "^1.0.94",
+    "array-hyper-unique": "^2.1.10",
     "tslib": ">=2",
-    "uni-string": "^2.0.7"
+    "uni-string": "^2.0.10"
   },
   "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f"
 }

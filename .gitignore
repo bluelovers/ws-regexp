@@ -221,3 +221,9 @@ dist/*.umd.*.*s
 
 !/.yarnrc.yml
 .turbo
+packages/regexpp2/scripts/clone-without-circular.d.ts
+packages/regexpp2/scripts/clone-without-circular.js
+packages/regexpp2/scripts/update-fixtures.d.ts
+packages/regexpp2/scripts/update-fixtures.js
+packages/regexpp2/scripts/update-unicode-ids.d.ts
+packages/regexpp2/scripts/update-unicode-ids.js

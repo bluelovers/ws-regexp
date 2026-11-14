@@ -1,3 +1,4 @@
+"use strict";
 const { computeTIndexFromTPart, arithmeticPrimaryCompositeMapping, } = require("./compose");
 describe("computeTIndexFromTPart", () => {
     test("should be tested", () => {

@@ -48,10 +48,16 @@
   },
   "scripts": {
     "coverage": "npx nyc npm run test",
-    "test": "echo \"Error: no test specified\"",
+    "test": "node --run test:node --",
     "test:jest": "jest --passWithNoTests",
     "test:jest:snapshot": "pnpm run test:jest -- -u",
+    "test:node": "node --run test:node:bin -- **/*.node-spec.ts **/*.node-test.ts **/*.spec.ts **/*.test.ts",
+    "test:node:bin": "tsx --test --test-update-snapshots --",
+    "test:node:bin:coverage": "node --run test:node:bin -- --experimental-test-coverage --",
     "test:snapshot": "pnpm run test -u",
+    "test:tsc": "tsc --noEmit & echo Type checking completed (main)",
+    "test:tsc:all": "node --run test:tsc && node --run test:tsc:sub",
+    "test:tsc:sub": "cd test && tsc --noEmit & echo Type checking completed (test)",
     "test:tsd": "ynpx tsd",
     "npm:publish": "npm publish",
     "npm:publish:lerna": "npx lerna publish --yes --cd-version patch",
@@ -60,20 +66,21 @@
     "prepublishOnly_": "pnpm run ncu && pnpm run sort-package-json && pnpm run test",
     "postpublish_": "git commit -m \"chore(release): publish\" .",
     "ncu": "npx yarn-tool ncu -u",
-    "sort-package-json": "npx yarn-tool sort"
+    "sort-package-json": "npx yarn-tool sort",
+    "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
     "@bluelovers/fast-glob": "^3.0.4",
     "@lazy-cjk/zh-convert": "^1.0.58",
-    "array-hyper-unique": "^2.1.8",
+    "array-hyper-unique": "^2.1.10",
     "bluebird": "^3.7.2",
-    "crlf-normalize": "^1.0.20",
+    "crlf-normalize": "^1.0.26",
     "debug-color2": "^1.3.2",
     "diff": "^9.0.0",
-    "fs-extra": "^11.4.0",
+    "fs-extra": "^11.4.1",
     "fs-iconv": "^3.1.21",
     "tslib": ">=2",
-    "yargs": "^18.1.0"
+    "yargs": "^18.2.0"
   },
   "preferGlobal": true,
   "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f"

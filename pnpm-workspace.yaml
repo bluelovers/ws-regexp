@@ -4,13 +4,13 @@ packages:
   - 'packages/@regexp-cjk/*'
   - 'packages/@node-novel/*'
 
-publicHoistPattern:
-  - 'regexp-cjk'
-  - '@lazy-cjk/sort'
-  - '@bluelovers/string-natural-compare'
-  - 'crlf-normalize'
-  - 'array-hyper-unique'
-  - '@lazy-cjk/zh-convert-table'
+# publicHoistPattern:
+#   - 'regexp-cjk'
+#   - '@lazy-cjk/sort'
+#   - '@bluelovers/string-natural-compare'
+#   - 'crlf-normalize'
+#   - 'array-hyper-unique'
+#   - '@lazy-cjk/zh-convert-table'
 
 linkWorkspacePackages: true
 saveWorkspaceProtocol: false
@@ -21,3 +21,8 @@ allowBuilds:
   '@parcel/watcher': true
   core-js-pure: true
   unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@bluelovers/jest-config@1.1.19'
+  - '@eslint/config-array@0.23.6'
+  - eslint@10.15.0
+  - jest-cache-directory@1.0.10
