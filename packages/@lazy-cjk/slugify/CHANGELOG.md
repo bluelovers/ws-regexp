@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/slugify@1.0.105...@lazy-cjk/slugify@2.0.0) (2026-11-14)
+
+
+
+### 🚨　Tests
+
+* **slugify:** 更新測試實作以符合 node:test 規範 ([8e6a4f5](https://github.com/bluelovers/ws-regexp/commit/8e6a4f57e31e725d7dabeb1fe82842f829682d0d))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [1.0.105](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/slugify@1.0.104...@lazy-cjk/slugify@1.0.105) (2026-09-06)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "regexp-cjk-plugin-escape-unicode-property",
-  "version": "1.0.42",
+  "version": "2.0.0",
   "description": "use regexpu for escape unicode property in regexp-cjk",
   "keywords": [
     "char",
@@ -80,9 +80,9 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@regexp-cjk/escape-unicode-property": "^1.0.32",
-    "@regexp-cjk/rewrite-pattern": "^1.0.37",
-    "regexpp2": "^1.3.38",
+    "@regexp-cjk/escape-unicode-property": "^2.0.0",
+    "@regexp-cjk/rewrite-pattern": "^2.0.0",
+    "regexpp2": "^2.0.0",
     "tslib": ">=2"
   },
   "peerDependencies": {

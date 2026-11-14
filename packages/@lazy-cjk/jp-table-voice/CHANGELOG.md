@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/jp-table-voice@1.0.42...@lazy-cjk/jp-table-voice@2.0.0) (2026-11-14)
+
+
+
+### 🚨　Tests
+
+* **@lazy-cjk/jp-table-voice:** 將測試框架從 jest 遷移至 node:test ([86626c6](https://github.com/bluelovers/ws-regexp/commit/86626c6bf8bf2ce8d715996564e48557d95aa344))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [1.0.42](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/jp-table-voice@1.0.41...@lazy-cjk/jp-table-voice@1.0.42) (2026-09-06)
 
 

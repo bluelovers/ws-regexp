@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/jp-table-convert",
-  "version": "1.0.55",
+  "version": "2.0.0",
   "description": "轉換 簡繁日 當中共通的 漢字",
   "keywords": [
     "char",
@@ -89,8 +89,8 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/jp-table-comparison": "^1.0.35",
-    "regexp-helper": "^1.0.46",
+    "@lazy-cjk/jp-table-comparison": "^2.0.0",
+    "regexp-helper": "^2.0.0",
     "tslib": ">=2",
     "uni-string": "^2.0.10"
   },

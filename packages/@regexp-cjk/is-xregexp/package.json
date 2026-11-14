@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/is-xregexp",
-  "version": "1.0.18",
+  "version": "2.0.0",
   "description": "檢查是否為 XRegExp 物件 (Check if object is XRegExp)",
   "keywords": [
     "xregexp",

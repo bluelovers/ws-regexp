@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/bluelovers/ws-regexp/compare/tieba-harmony@2.0.44...tieba-harmony@3.0.0) (2026-11-14)
+
+
+
+### 🚨　Tests
+
+* **test:** 將測試框架從 Jest 遷移至 node:test ([d1ab3d6](https://github.com/bluelovers/ws-regexp/commit/d1ab3d6d6db07e29ef436bf28cf9e8eff44c92f5))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [2.0.44](https://github.com/bluelovers/ws-regexp/compare/tieba-harmony@2.0.43...tieba-harmony@2.0.44) (2026-09-06)
 
 

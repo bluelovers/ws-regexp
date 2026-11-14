@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/rewrite-flags",
-  "version": "1.0.26",
+  "version": "2.0.0",
   "description": "重寫正規表達式標誌 (Rewrite RegExp flags)",
   "keywords": [
     "regexp",

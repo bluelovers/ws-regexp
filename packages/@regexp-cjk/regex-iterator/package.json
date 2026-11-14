@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/regex-iterator",
-  "version": "1.0.38",
+  "version": "2.0.0",
   "description": "正規表達式迭代器 (RegExp iterator)",
   "keywords": [
     "regex",
@@ -58,7 +58,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@regexp-cjk/clone-regexp": "^1.0.28",
+    "@regexp-cjk/clone-regexp": "^2.0.0",
     "ts-type": "^3.0.19",
     "tslib": ">=2"
   },

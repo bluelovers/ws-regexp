@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/clone-regexp",
-  "version": "1.0.28",
+  "version": "2.0.0",
   "description": "克隆正規表達式物件 (Clone RegExp object)",
   "homepage": "https://github.com/bluelovers/ws-regexp/tree/master/packages/@regexp-cjk/clone-regexp#readme",
   "bugs": {
@@ -38,7 +38,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@regexp-cjk/rewrite-flags": "^1.0.26",
+    "@regexp-cjk/rewrite-flags": "^2.0.0",
     "clone-regexp": "<3 >=2.2",
     "tslib": ">=2"
   },

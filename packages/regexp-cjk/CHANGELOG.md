@@ -3,6 +3,28 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.0.0](https://github.com/bluelovers/ws-regexp/compare/regexp-cjk@3.3.120...regexp-cjk@4.0.0) (2026-11-14)
+
+
+
+### 🛠　Build System
+
+* **regexp-cjk:** 自動化版本同步與更新測試規範 ([bfabd23](https://github.com/bluelovers/ws-regexp/commit/bfabd23ee0da10138e86ecfcc27e600bdd4c928c))
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+### ♻️　Chores
+
+* sync version ([c856407](https://github.com/bluelovers/ws-regexp/commit/c8564079bdea4ee453ffed9b607808df81017ad6))
+* **regexp-cjk:** 簡化內部函數導出方式 ([bd94de1](https://github.com/bluelovers/ws-regexp/commit/bd94de15dac5688762b12a35614283e015bd5111))
+
+
+### 🔖　Miscellaneous
+
+* . ([e0ebe1c](https://github.com/bluelovers/ws-regexp/commit/e0ebe1c46685e709c90eb16d80bf343684c1a492))
+
+
+
 ## [3.3.120](https://github.com/bluelovers/ws-regexp/compare/regexp-cjk@3.3.119...regexp-cjk@3.3.120) (2026-09-06)
 
 

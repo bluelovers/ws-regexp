@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-convert@1.0.58...@lazy-cjk/zh-convert@2.0.0) (2026-11-14)
+
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+### ♻️　Chores
+
+* **@lazy-cjk/zh-convert:** 新增開發依賴 @lazy-cjk/zh-convert-table ([539e629](https://github.com/bluelovers/ws-regexp/commit/539e629782fbad95e1b9c78440e4d54a2b4f4a5b))
+
+
+
 ## [1.0.58](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-convert@1.0.57...@lazy-cjk/zh-convert@1.0.58) (2026-09-06)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/zh-slugify",
-  "version": "1.0.96",
+  "version": "2.0.0",
   "description": "",
   "keywords": [
     "char",
@@ -84,8 +84,8 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/zh-table-greedy": "^1.0.97",
-    "@lazy-cjk/zh-table-list": "^1.0.94",
+    "@lazy-cjk/zh-table-greedy": "^2.0.0",
+    "@lazy-cjk/zh-table-list": "^2.0.0",
     "tslib": ">=2"
   },
   "publishConfig": {

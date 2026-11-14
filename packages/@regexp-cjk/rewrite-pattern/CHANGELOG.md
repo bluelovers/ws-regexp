@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@regexp-cjk/rewrite-pattern@1.0.37...@regexp-cjk/rewrite-pattern@2.0.0) (2026-11-14)
+
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [1.0.37](https://github.com/bluelovers/ws-regexp/compare/@regexp-cjk/rewrite-pattern@1.0.36...@regexp-cjk/rewrite-pattern@1.0.37) (2026-09-06)
 
 **Note:** Version bump only for package @regexp-cjk/rewrite-pattern

@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/jp-table-convert@1.0.55...@lazy-cjk/jp-table-convert@2.0.0) (2026-11-14)
+
+
+
+### 🚨　Tests
+
+* **test:** 將測試框架從 Jest 遷移至 node:test ([d1ab3d6](https://github.com/bluelovers/ws-regexp/commit/d1ab3d6d6db07e29ef436bf28cf9e8eff44c92f5))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+### 🔖　Miscellaneous
+
+* . ([0667faf](https://github.com/bluelovers/ws-regexp/commit/0667fafc959b13df43907396095330c2320822ca))
+
+
+
 ## [1.0.55](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/jp-table-convert@1.0.54...@lazy-cjk/jp-table-convert@1.0.55) (2026-09-06)
 
 **Note:** Version bump only for package @lazy-cjk/jp-table-convert

@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/zh-table-alias",
-  "version": "1.0.72",
+  "version": "2.0.0",
   "description": "中文漢字別名對照表 (Chinese character alias mapping table)",
   "keywords": [
     "char",
@@ -89,15 +89,15 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/jp-table-alias": "^1.0.50",
-    "@lazy-cjk/zh-convert": "^1.0.58",
+    "@lazy-cjk/jp-table-alias": "^2.0.0",
+    "@lazy-cjk/zh-convert": "^2.0.0",
     "array-hyper-unique": "^2.1.10",
     "deepmerge-plus": "^4.0.1",
     "ts-type": "^3.0.19",
     "tslib": ">=2"
   },
   "devDependencies": {
-    "@lazy-cjk/sort": "^1.0.75"
+    "@lazy-cjk/sort": "^2.0.0"
   },
   "publishConfig": {
     "access": "public"

@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/regexp-range-table",
-  "version": "1.0.11",
+  "version": "2.0.0",
   "description": "正規表達式範圍對照表 (RegExp range mapping table)",
   "keywords": [
     "big5",
@@ -158,7 +158,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "devDependencies": {
-    "@lazy-cjk/japanese": "^1.2.39"
+    "@lazy-cjk/japanese": "^2.0.0"
   },
   "publishConfig": {
     "access": "public"

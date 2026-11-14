@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-greedy@1.0.97...@lazy-cjk/zh-table-greedy@2.0.0) (2026-11-14)
+
+
+
+### 📦　Code Refactoring
+
+* **@lazy-cjk/zh-table-greedy:** 使用 regexp-helper 替換 regexp-cjk ([26ac6cc](https://github.com/bluelovers/ws-regexp/commit/26ac6cc74dad38dfad54a5e7c1882086d69bb037))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [1.0.97](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-greedy@1.0.96...@lazy-cjk/zh-table-greedy@1.0.97) (2026-09-06)
 
 

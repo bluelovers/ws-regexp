@@ -1,6 +1,6 @@
 {
   "name": "regexp-range",
-  "version": "2.0.10",
+  "version": "3.0.0",
   "description": "create regex class range string `[一-十]` `[⓪-㊿]` ...",
   "keywords": [
     "chinese",
@@ -90,7 +90,7 @@
   },
   "dependencies": {
     "@bluelovers/fill-range": "^7.0.2",
-    "@lazy-cjk/regexp-range-table": "^1.0.11",
+    "@lazy-cjk/regexp-range-table": "^2.0.0",
     "array-hyper-unique": "^2.1.10"
   },
   "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f"

@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/zh-table-list",
-  "version": "1.0.94",
+  "version": "2.0.0",
   "description": "中文漢字對照表工具 (Chinese character mapping table tool)",
   "keywords": [
     "char",
@@ -85,11 +85,11 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/jp-table-alias": "^1.0.50",
-    "@lazy-cjk/jp-table-convert": "^1.0.55",
-    "@lazy-cjk/zh-convert": "^1.0.58",
-    "@lazy-cjk/zh-table-alias": "^1.0.72",
-    "@lazy-cjk/zh-table-greedy": "^1.0.97",
+    "@lazy-cjk/jp-table-alias": "^2.0.0",
+    "@lazy-cjk/jp-table-convert": "^2.0.0",
+    "@lazy-cjk/zh-convert": "^2.0.0",
+    "@lazy-cjk/zh-table-alias": "^2.0.0",
+    "@lazy-cjk/zh-table-greedy": "^2.0.0",
     "array-hyper-unique": "^2.1.10",
     "tslib": ">=2",
     "uni-string": "^2.0.10"

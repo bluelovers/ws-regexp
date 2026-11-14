@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/create-xregexp",
-  "version": "1.0.23",
+  "version": "2.0.0",
   "description": "建立 XRegExp 物件 (Create XRegExp object)",
   "keywords": [
     "xregexp",
@@ -48,7 +48,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@regexp-cjk/is-xregexp": "^1.0.18",
+    "@regexp-cjk/is-xregexp": "^2.0.0",
     "tslib": ">=2"
   },
   "peerDependencies": {

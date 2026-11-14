@@ -1,6 +1,6 @@
 {
   "name": "regexp-support",
-  "version": "1.0.62",
+  "version": "2.0.0",
   "description": "check RegExp ( regular expressions ) support",
   "keywords": [
     "check",
@@ -63,7 +63,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@regexp-cjk/types": "^1.0.10",
+    "@regexp-cjk/types": "^2.0.0",
     "array-hyper-unique": "^2.1.10",
     "sort-object-keys2": "^3.0.10",
     "tslib": ">=2"

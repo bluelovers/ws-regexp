@@ -1,6 +1,6 @@
 {
   "name": "@regexp-cjk/regex-pinyin",
-  "version": "1.0.14",
+  "version": "2.0.0",
   "description": "check input text is pinyin like",
   "keywords": [
     "pinyin",
@@ -45,7 +45,7 @@
     "tslib": ">=2"
   },
   "devDependencies": {
-    "@lazy-cjk/cns-11643": "^1.0.36"
+    "@lazy-cjk/cns-11643": "^2.0.0"
   },
   "publishConfig": {
     "access": "public"

@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.0.0](https://github.com/bluelovers/ws-regexp/compare/regexp-parser-literal@1.1.43...regexp-parser-literal@2.0.0) (2026-11-14)
+
+
+
+### 🚨　Tests
+
+* **regexp-parser-literal:** 將測試框架從 jest 遷移至 node:test ([0025270](https://github.com/bluelovers/ws-regexp/commit/00252704e97fe5bf61b72d4cf543b3855cec723b))
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+### 🔖　Miscellaneous
+
+* . ([e3b7185](https://github.com/bluelovers/ws-regexp/commit/e3b718551888efe9ab574786e05b636460986365))
+
+
+
 ## [1.1.43](https://github.com/bluelovers/ws-regexp/compare/regexp-parser-literal@1.1.42...regexp-parser-literal@1.1.43) (2026-09-06)
 
 

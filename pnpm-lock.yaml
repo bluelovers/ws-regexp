@@ -67,7 +67,7 @@ importers:
         version: 30.5.1
       regexp-cjk:
         specifier: ^3.3.120
-        version: link:packages/regexp-cjk
+        version: 3.3.120(ts-toolbelt@9.6.0)
       sort-object-keys2:
         specifier: ^3.0.10
         version: 3.0.10
@@ -164,7 +164,7 @@ importers:
         specifier: ^16.0.0
         version: 16.0.0
       regexgen2:
-        specifier: ^1.3.31
+        specifier: ^2.0.0
         version: link:../../regexgen
 
   packages/@lazy-cjk/japanese:
@@ -185,7 +185,7 @@ importers:
   packages/@lazy-cjk/jp-table-alias:
     dependencies:
       '@lazy-cjk/jp-table-convert':
-        specifier: ^1.0.55
+        specifier: ^2.0.0
         version: link:../jp-table-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -207,10 +207,10 @@ importers:
         version: 1.0.35
     devDependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^1.0.50
+        specifier: ^2.0.0
         version: link:../jp-table-alias
       '@lazy-cjk/sort':
-        specifier: ^1.0.75
+        specifier: ^2.0.0
         version: link:../sort
       crlf-normalize:
         specifier: ^1.0.26
@@ -219,10 +219,10 @@ importers:
   packages/@lazy-cjk/jp-table-convert:
     dependencies:
       '@lazy-cjk/jp-table-comparison':
-        specifier: ^1.0.35
+        specifier: ^2.0.0
         version: link:../jp-table-comparison
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../../regexp-helper
       tslib:
         specifier: '>=2'
@@ -270,10 +270,10 @@ importers:
   packages/@lazy-cjk/novel-filename:
     dependencies:
       '@lazy-cjk/jp-table-convert':
-        specifier: ^1.0.55
+        specifier: ^2.0.0
         version: link:../jp-table-convert
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../zh-convert
       tslib:
         specifier: '>=2'
@@ -282,28 +282,28 @@ importers:
   packages/@lazy-cjk/regexp-range-table:
     devDependencies:
       '@lazy-cjk/japanese':
-        specifier: ^1.2.39
+        specifier: ^2.0.0
         version: link:../japanese
 
   packages/@lazy-cjk/slugify:
     dependencies:
       '@lazy-cjk/cns-11643':
-        specifier: ^1.0.36
+        specifier: ^2.0.0
         version: link:../cns-11643
       '@lazy-cjk/emoji-regex':
-        specifier: ^1.0.25
+        specifier: ^2.0.0
         version: link:../emoji-regex
       '@lazy-cjk/japanese':
-        specifier: ^1.2.39
+        specifier: ^2.0.0
         version: link:../japanese
       '@lazy-cjk/korean-romanize':
-        specifier: ^1.0.33
+        specifier: ^2.0.0
         version: link:../korean-romanize
       '@lazy-cjk/zh-slugify':
-        specifier: ^1.0.96
+        specifier: ^2.0.0
         version: link:../zh-slugify
       '@regexp-cjk/regex-pinyin':
-        specifier: ^1.0.14
+        specifier: ^2.0.0
         version: link:../../@regexp-cjk/regex-pinyin
       '@sindresorhus/transliterate':
         specifier: <1
@@ -315,7 +315,7 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../../regexp-helper
       transliteration:
         specifier: ^2.7.0
@@ -337,7 +337,7 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-cjk/zh-slugify':
-        specifier: ^1.0.96
+        specifier: ^2.0.0
         version: link:../zh-slugify
       tslib:
         specifier: '>=2'
@@ -350,13 +350,13 @@ importers:
         version: 2.8.1
     devDependencies:
       '@lazy-cjk/util':
-        specifier: ^1.0.23
+        specifier: ^2.0.0
         version: link:../util
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../zh-convert
       '@lazy-cjk/zh-convert-table':
-        specifier: ^1.0.29
+        specifier: ^2.0.0
         version: link:../zh-convert-table
 
   packages/@lazy-cjk/util:
@@ -371,13 +371,13 @@ importers:
   packages/@lazy-cjk/zh-convert:
     dependencies:
       '@lazy-cjk/static-build-zh-convert':
-        specifier: ^1.0.61
+        specifier: ^2.0.0
         version: link:../static-build-zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../../regexp-helper
       tslib:
         specifier: '>=2'
@@ -390,7 +390,7 @@ importers:
         specifier: ^2.0.3
         version: 2.0.3(@types/bluebird@3.5.42)(@types/node@26.6.6)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(ts-toolbelt@9.6.0)
       '@lazy-cjk/zh-convert-table':
-        specifier: ^1.0.29
+        specifier: ^2.0.0
         version: link:../zh-convert-table
 
   packages/@lazy-cjk/zh-convert-table:
@@ -406,10 +406,10 @@ importers:
   packages/@lazy-cjk/zh-slugify:
     dependencies:
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^1.0.97
+        specifier: ^2.0.0
         version: link:../zh-table-greedy
       '@lazy-cjk/zh-table-list':
-        specifier: ^1.0.94
+        specifier: ^2.0.0
         version: link:../zh-table-list
       tslib:
         specifier: '>=2'
@@ -418,10 +418,10 @@ importers:
   packages/@lazy-cjk/zh-table-alias:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^1.0.50
+        specifier: ^2.0.0
         version: link:../jp-table-alias
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -437,7 +437,7 @@ importers:
         version: 2.8.1
     devDependencies:
       '@lazy-cjk/sort':
-        specifier: ^1.0.75
+        specifier: ^2.0.0
         version: link:../sort
 
   packages/@lazy-cjk/zh-table-greedy:
@@ -453,25 +453,25 @@ importers:
         version: 2.0.10
     devDependencies:
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../../regexp-helper
 
   packages/@lazy-cjk/zh-table-list:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^1.0.50
+        specifier: ^2.0.0
         version: link:../jp-table-alias
       '@lazy-cjk/jp-table-convert':
-        specifier: ^1.0.55
+        specifier: ^2.0.0
         version: link:../jp-table-convert
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../zh-convert
       '@lazy-cjk/zh-table-alias':
-        specifier: ^1.0.72
+        specifier: ^2.0.0
         version: link:../zh-table-alias
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^1.0.97
+        specifier: ^2.0.0
         version: link:../zh-table-greedy
       array-hyper-unique:
         specifier: ^2.1.10
@@ -489,13 +489,13 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       regexp-cjk:
-        specifier: ^3.3.120
+        specifier: ^4.0.0
         version: link:../../regexp-cjk
       regexp-parser-literal:
-        specifier: ^1.1.43
+        specifier: ^2.0.0
         version: link:../../regexp-parser-literal
       regexpp2:
-        specifier: ^1.3.38
+        specifier: ^2.0.0
         version: link:../../regexpp2
       tslib:
         specifier: '>=2'
@@ -504,7 +504,7 @@ importers:
   packages/@regexp-cjk/clone-regexp:
     dependencies:
       '@regexp-cjk/rewrite-flags':
-        specifier: ^1.0.26
+        specifier: ^2.0.0
         version: link:../rewrite-flags
       clone-regexp:
         specifier: <3 >=2.2
@@ -516,7 +516,7 @@ importers:
   packages/@regexp-cjk/create-xregexp:
     dependencies:
       '@regexp-cjk/is-xregexp':
-        specifier: ^1.0.18
+        specifier: ^2.0.0
         version: link:../is-xregexp
       tslib:
         specifier: '>=2'
@@ -528,7 +528,7 @@ importers:
   packages/@regexp-cjk/escape-unicode-property:
     dependencies:
       '@regexp-cjk/rewrite-pattern':
-        specifier: ^1.0.37
+        specifier: ^2.0.0
         version: link:../rewrite-pattern
       lodash:
         specifier: ^4.18.1
@@ -538,7 +538,7 @@ importers:
         version: 2.8.1
     devDependencies:
       '@regexp-cjk/rewrite-flags':
-        specifier: ^1.0.26
+        specifier: ^2.0.0
         version: link:../rewrite-flags
 
   packages/@regexp-cjk/is-xregexp:
@@ -550,7 +550,7 @@ importers:
   packages/@regexp-cjk/regex-iterator:
     dependencies:
       '@regexp-cjk/clone-regexp':
-        specifier: ^1.0.28
+        specifier: ^2.0.0
         version: link:../clone-regexp
       ts-type:
         specifier: ^3.0.19
@@ -570,7 +570,7 @@ importers:
         version: 2.8.1
     devDependencies:
       '@lazy-cjk/cns-11643':
-        specifier: ^1.0.36
+        specifier: ^2.0.0
         version: link:../../@lazy-cjk/cns-11643
 
   packages/@regexp-cjk/regexpu-core-v4:
@@ -597,10 +597,10 @@ importers:
   packages/@regexp-cjk/rewrite-pattern:
     dependencies:
       '@regexp-cjk/regexpu-core-v4':
-        specifier: ^1.0.12
+        specifier: ^2.0.0
         version: link:../regexpu-core-v4
       '@regexp-cjk/rewrite-flags':
-        specifier: ^1.0.26
+        specifier: ^2.0.0
         version: link:../rewrite-flags
       lodash:
         specifier: ^4.18.1
@@ -618,40 +618,40 @@ importers:
   packages/cjk-conv:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^1.0.50
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/jp-table-alias
       '@lazy-cjk/jp-table-comparison':
-        specifier: ^1.0.35
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/jp-table-comparison
       '@lazy-cjk/jp-table-convert':
-        specifier: ^1.0.55
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/jp-table-convert
       '@lazy-cjk/jp-table-voice':
-        specifier: ^1.0.42
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/jp-table-voice
       '@lazy-cjk/novel-filename':
-        specifier: ^1.0.60
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/novel-filename
       '@lazy-cjk/util':
-        specifier: ^1.0.23
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/util
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-convert
       '@lazy-cjk/zh-convert-table':
-        specifier: ^1.0.29
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-convert-table
       '@lazy-cjk/zh-slugify':
-        specifier: ^1.0.96
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-slugify
       '@lazy-cjk/zh-table-alias':
-        specifier: ^1.0.72
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-alias
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^1.0.97
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-greedy
       '@lazy-cjk/zh-table-list':
-        specifier: ^1.0.94
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-list
       array-hyper-unique:
         specifier: ^2.1.10
@@ -669,7 +669,7 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@lazy-cjk/zh-convert':
-        specifier: ^1.0.58
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -702,7 +702,7 @@ importers:
   packages/execall2:
     dependencies:
       '@regexp-cjk/clone-regexp':
-        specifier: ^1.0.28
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/clone-regexp
       tslib:
         specifier: '>=2'
@@ -723,7 +723,7 @@ importers:
   packages/regexp-cjk:
     dependencies:
       '@lazy-cjk/zh-table-list':
-        specifier: ^1.0.94
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-list
       array-hyper-unique:
         specifier: ^2.1.10
@@ -732,16 +732,16 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../regexp-helper
       regexp-parser-event:
-        specifier: ^1.1.50
+        specifier: ^2.0.0
         version: link:../regexp-parser-event
       regexp-parser-literal:
-        specifier: ^1.1.43
+        specifier: ^2.0.0
         version: link:../regexp-parser-literal
       regexp-range:
-        specifier: ^2.0.10
+        specifier: ^3.0.0
         version: link:../regexp-range
       tslib:
         specifier: '>=2'
@@ -750,10 +750,10 @@ importers:
   packages/regexp-cjk-plugin-escape-unicode-property:
     dependencies:
       '@regexp-cjk/escape-unicode-property':
-        specifier: ^1.0.32
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/escape-unicode-property
       '@regexp-cjk/rewrite-pattern':
-        specifier: ^1.0.37
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/rewrite-pattern
       regexp-cjk:
         specifier: '*'
@@ -762,7 +762,7 @@ importers:
         specifier: '*'
         version: link:../regexp-parser-event
       regexpp2:
-        specifier: ^1.3.38
+        specifier: ^2.0.0
         version: link:../regexpp2
       tslib:
         specifier: '>=2'
@@ -801,13 +801,13 @@ importers:
   packages/regexp-cjk-with-plugin-enabled:
     dependencies:
       regexp-cjk:
-        specifier: ^3.3.120
+        specifier: ^4.0.0
         version: link:../regexp-cjk
       regexp-cjk-plugin-escape-unicode-property:
-        specifier: ^1.0.42
+        specifier: ^2.0.0
         version: link:../regexp-cjk-plugin-escape-unicode-property
       regexp-cjk-plugin-extra:
-        specifier: ^1.0.48
+        specifier: ^2.0.0
         version: link:../regexp-cjk-plugin-extra
       tslib:
         specifier: '>=2'
@@ -816,29 +816,29 @@ importers:
   packages/regexp-class-to-regenerate:
     dependencies:
       '@regexp-cjk/regexpu-core-v4':
-        specifier: ^1.0.12
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/regexpu-core-v4
       regenerate:
         specifier: ^1.5.0
         version: 1.5.0
       regexp-parser-event:
-        specifier: ^1.1.50
+        specifier: ^2.0.0
         version: link:../regexp-parser-event
       tslib:
         specifier: '>=2'
         version: 2.8.1
     devDependencies:
       regexpp2:
-        specifier: ^1.3.38
+        specifier: ^2.0.0
         version: link:../regexpp2
 
   packages/regexp-helper:
     dependencies:
       regexp-helper-core:
-        specifier: ^2.0.13
+        specifier: ^3.0.0
         version: link:../regexp-helper-core
       regexp-support:
-        specifier: ^1.0.62
+        specifier: ^2.0.0
         version: link:../regexp-support
       tslib:
         specifier: '>=2'
@@ -852,10 +852,10 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       regexp-parser-literal:
-        specifier: ^1.1.43
+        specifier: ^2.0.0
         version: link:../regexp-parser-literal
       regexpp2:
-        specifier: ^1.3.38
+        specifier: ^2.0.0
         version: link:../regexpp2
       ts-type:
         specifier: ^3.0.19
@@ -877,7 +877,7 @@ importers:
         specifier: ^11.0.0
         version: 11.0.0
       regexpp2:
-        specifier: ^1.3.38
+        specifier: ^2.0.0
         version: link:../regexpp2
       tslib:
         specifier: '>=2'
@@ -896,7 +896,7 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       '@lazy-cjk/regexp-range-table':
-        specifier: ^1.0.11
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/regexp-range-table
       array-hyper-unique:
         specifier: ^2.1.10
@@ -905,7 +905,7 @@ importers:
   packages/regexp-support:
     dependencies:
       '@regexp-cjk/types':
-        specifier: ^1.0.10
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/types
       array-hyper-unique:
         specifier: ^2.1.10
@@ -954,16 +954,16 @@ importers:
   packages/xregexp-plugin-hanzi-cjk:
     dependencies:
       '@lazy-cjk/zh-table-list':
-        specifier: ^1.0.94
+        specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-list
       '@regexp-cjk/create-xregexp':
-        specifier: ^1.0.23
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/create-xregexp
       '@regexp-cjk/is-xregexp':
-        specifier: ^1.0.18
+        specifier: ^2.0.0
         version: link:../@regexp-cjk/is-xregexp
       regexp-helper:
-        specifier: ^1.0.46
+        specifier: ^2.0.0
         version: link:../regexp-helper
       tslib:
         specifier: '>=2'
@@ -1390,11 +1390,20 @@ packages:
   '@lazy-cjk/jp-table-alias@1.0.47':
     resolution: {integrity: sha512-rMe0aNydnwH0gz8ah4wp+YEmejCsiNAdpa5xOpbS7R2eLfy6GFetpHEWULv3T43/wUb5qISqsIDfs6sU0EwwAQ==}
 
+  '@lazy-cjk/jp-table-alias@1.0.50':
+    resolution: {integrity: sha512-zHfC6PsWQbKBO99jWH84uscIE1GCYz330f4zzpUXE9oaQdgwGsKHvM5pdzVbUvu/Hl5JaIhTKS8svo7WoxaumA==}
+
   '@lazy-cjk/jp-table-comparison@1.0.32':
     resolution: {integrity: sha512-zRBAluUboJA8ANc20ev5qFXa3kfhWtDdHXFZbw9HwOtkNXiwVB1+BB8GBgNs8DDfrKN1TBKwkVPVOyx/6QjZvg==}
 
+  '@lazy-cjk/jp-table-comparison@1.0.35':
+    resolution: {integrity: sha512-KJruA+Pt5zCb5UHDzGxljvc2Dg0xMVklmG2o5AvgoQoeRRNJ1gZB0dABEe4tXUk+EMVHy/ClkVXO2YRy0qcG9g==}
+
   '@lazy-cjk/jp-table-convert@1.0.52':
     resolution: {integrity: sha512-jTDqXjWBflAnsuLNl462V/CNEgwbi3ELEt3CL2N7vL45eQQFVUwhGR4FnLh2l6G3EHKg8steSd3pfe6GlS2cNw==}
+
+  '@lazy-cjk/jp-table-convert@1.0.55':
+    resolution: {integrity: sha512-R5FUP9dFlo/QQYKkIlQnlBAd17Pqc6YXqwidNOiMvm3OP84/7FdfCufJ6OFHrA274hQazeXCLyC0B3CI24kxtQ==}
 
   '@lazy-cjk/jp-table-voice@1.0.40':
     resolution: {integrity: sha512-GKkMOLYsPvT0QMLdUshRiCVSPF0e1s3Sh5PNGdsk9AWerp4G6AJOAwvKo6Ax6N4VfEMS2NTlkPZDt3gDjBBOLQ==}
@@ -1402,8 +1411,14 @@ packages:
   '@lazy-cjk/novel-filename@1.0.57':
     resolution: {integrity: sha512-r618ozqLFAtyIYrud6HNs5lUCVTYyh8xJjzFK/QOJcXP/oLkXpkvcFKjDBQc+w8mqUrJno4ZZ5WlDBQfHH59qw==}
 
+  '@lazy-cjk/regexp-range-table@1.0.11':
+    resolution: {integrity: sha512-F2M0Afw4BcDaKTjkNkzfF9yoWmoXEAs629Lemj5f9hWQEd0bbJS9eKfVH5JczntDYq0KvImynXVS8V7BC2i60Q==}
+
   '@lazy-cjk/static-build-zh-convert@1.0.58':
     resolution: {integrity: sha512-gDJg9ML5lM7tslwX2G6BRAjca+u88VeWdeB9vjALeAMAq3nHaBn3MQ9bihIUoaaiJnuplRG9XSF7TJDsxuzT6A==}
+
+  '@lazy-cjk/static-build-zh-convert@1.0.61':
+    resolution: {integrity: sha512-W7/ig5FpfzuFmQ9EvERWBWglh0XnupRAVUFkgm6BEY75lK2FoNU/FC5+VIN4gntnrcXo7ea6iFZAqDtwvY4a+g==}
 
   '@lazy-cjk/str-util-char-code-at@1.0.1':
     resolution: {integrity: sha512-4u992lU3Tj6CRdiDRldVmEzrgafgCegNVI2XPXOedKlc5AnnrEnPtk52WB4T33UR32XAL69pUFfDSEgthnBu3g==}
@@ -1423,17 +1438,29 @@ packages:
   '@lazy-cjk/zh-convert@1.0.55':
     resolution: {integrity: sha512-jSpUNzKlcWcEEa4YBD+lggpxtkKqqRkgJrEETSV2VsAEEqeqBSbseBXl7Mw9mdFIHqvUoOWYfldqAYqO2AjZ1w==}
 
+  '@lazy-cjk/zh-convert@1.0.58':
+    resolution: {integrity: sha512-q3mmZLGr8SwKHJUqdK91pW14vF2Byf7Z4ngrG6jpcZ5I9X4R2vEvcHm5W2RNZFLJUkCQRF/ByJKAG3aGe0HgJQ==}
+
   '@lazy-cjk/zh-slugify@1.0.93':
     resolution: {integrity: sha512-6tXe2O6+Xy8CmKYm8iavZOe5ItsF07JJsSVb18zXRcmNeAHY7hZu8XrySCbz5pmX46qB406k8GX6Gj9X6AFTmQ==}
 
   '@lazy-cjk/zh-table-alias@1.0.69':
     resolution: {integrity: sha512-fJl97Kam+wXGsCjdtJT/Y8lRBesefOt7rJHIw1+UOSGTPN17vP+lqSO9WTAFCM2jvCPA1nMOzlAaYzlEJsetIg==}
 
+  '@lazy-cjk/zh-table-alias@1.0.72':
+    resolution: {integrity: sha512-ZCKQZMYvVOrs+BKvm3UV6MSCT+HrUQz2uFibni23UeqGIOavcz0+gR5VvipuhqWwTN8XqJgjx5Mu9uRoe7vN8w==}
+
   '@lazy-cjk/zh-table-greedy@1.0.95':
     resolution: {integrity: sha512-v1UDaIMCYhv240iOFBpG/HAyvvfbPMmgPd9raVjX0zW4QL0jP8Ch9HOaFQkcbMSjH8eYruQllc8NhfVhFQWZCg==}
 
+  '@lazy-cjk/zh-table-greedy@1.0.97':
+    resolution: {integrity: sha512-h+8+FruetQ5QvovlQEtp2/6rBJsbztAVp0VdwP51N43MUVsnNJsgdbcZtqyqpKFoOD8Yt8nwXz/fT/6W1XprjQ==}
+
   '@lazy-cjk/zh-table-list@1.0.91':
     resolution: {integrity: sha512-9ll3qjBTjC7NgGqY3nenBHpyhTk9pmTnCsnLQBdBPrLTSmjg0X15UgevFZp2PJQDV/KxMDiAjkobbaSbXbi+Cg==}
+
+  '@lazy-cjk/zh-table-list@1.0.94':
+    resolution: {integrity: sha512-4a0EO6OB9pnLttVYJmSDZ0EKccOJLqywKRB70b9N/ZeUkI4tPRfdV+P6fMZpTH9N1DM/d1hm57ZKEeQ2qjExrg==}
 
   '@lazy-cjk/zh2num@1.0.2':
     resolution: {integrity: sha512-fKxPKWZ/eNYqDBtBYkPxzuFgJW36U77Djw6HS6fK61mylcVwC5lo/8jsnWcG5H0ubSK8HBeRp7wSsPchzXOA/Q==}
@@ -3066,6 +3093,9 @@ packages:
   regenerate@1.5.0:
     resolution: {integrity: sha512-1s+CxXjJ71i7LNVy8nYwg47XV4y6lAnOEhsMtSKq3WpmPfhl9LuKlTqKIn/3yUpE8lBz+W+TT88Bxyhnr0U4yw==}
 
+  regexp-cjk@3.3.120:
+    resolution: {integrity: sha512-Uy7/HgXJvFdf5iWnPrdpOqY7CrWPPm+CT3vnme1UqEn0T068unfZE2F75AhNNSpe23sfp4CSmCAznmAwIHFQcg==}
+
   regexp-helper-core@2.0.10:
     resolution: {integrity: sha512-lKiQSYAbQ0j9rro4V2KWB76q/5ElZ3h68+W0+CZzwduanyx0KFmPsnuiF0yIjTfaoL7FVvXUFYU+r7yq6MnsWg==}
 
@@ -3075,8 +3105,27 @@ packages:
   regexp-helper@1.0.43:
     resolution: {integrity: sha512-ghR+tDbk/fe1PMF4KCQrroMBbLzbzVfpKljkvXLx92WhlU8+QfuXiupzBtmPehdrVVOrlrsYW9RMe/eupcCbYw==}
 
+  regexp-helper@1.0.46:
+    resolution: {integrity: sha512-KDdOqktb2H1tUJnBRHMikTODIQvjnBFhEfgDp0tp1H4m84O9mONNzmad5odnY+iqEqIMsNpEWH2PavtfNZOf+Q==}
+
+  regexp-parser-event@1.1.50:
+    resolution: {integrity: sha512-UFggFTajwvASd64mZsWSxJK+m5/7ItopT548WItRVkW+XuPjLtvNXWTL00XsMgTMg3AvNHvJ1e8BMOAQyzPx7Q==}
+
+  regexp-parser-literal@1.1.43:
+    resolution: {integrity: sha512-fNclf6D55VNcQf3Gv8WBFEjDkO1RqrAVCG8Ep8f73XXA56nH2K3pqPTqk/BACxZHUMVJrAQdh4GqZT6FG4Z6KA==}
+
+  regexp-range@2.0.10:
+    resolution: {integrity: sha512-wqC6M1lxixmq6uPh15jvDMs80fOBNhCbdsPgFnniz4vphykqdZfZmDNy+TvTMd/oQ8dTxjhufIQilHgsiRor5Q==}
+
   regexp-support@1.0.59:
     resolution: {integrity: sha512-tSZMEId5YeoeB0vAJgOYaK7C1rBX+8Zycr0JFtPk++bcdaLnk+W6ap66V3Z9QrcdU1pINg7icliHn/vTYTGUCw==}
+
+  regexp-support@1.0.62:
+    resolution: {integrity: sha512-K8MEFZMYmEd6CrrA8sNACSdG6Tte2m9bVLsTujf8Y/x4mzYnUdeteM4TOabJfQ10SxnzkVDN6udPzfjJON9S8Q==}
+
+  regexpp2@1.3.38:
+    resolution: {integrity: sha512-2eJ3JrsMmdDoBbR39QbqAYifbhSnfdpLKZRohRrDrOCYpvsh2am+0NZzBMJJI1Od3eLTn1AHBG4iETPfOJ4FPQ==}
+    engines: {node: '>=4.0.0'}
 
   regexpu-core@4.8.0:
     resolution: {integrity: sha512-1F6bYsoYiz6is+oz70NWur2Vlh9KWtswuRuzJOfeYUrfPX2o8n74AnUVaOGDbUqVGO9fNHu48/pjJO4sNVwsOg==}
@@ -4127,6 +4176,14 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
+  '@lazy-cjk/jp-table-alias@1.0.50(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/jp-table-convert': 1.0.55(ts-toolbelt@9.6.0)
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   '@lazy-cjk/jp-table-comparison@1.0.32(ts-toolbelt@9.6.0)':
     dependencies:
       array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
@@ -4134,10 +4191,27 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
+  '@lazy-cjk/jp-table-comparison@1.0.35(ts-toolbelt@9.6.0)':
+    dependencies:
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+      zero-width: 1.0.35
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   '@lazy-cjk/jp-table-convert@1.0.52(ts-toolbelt@9.6.0)':
     dependencies:
       '@lazy-cjk/jp-table-comparison': 1.0.32(ts-toolbelt@9.6.0)
       regexp-helper: 1.0.43
+      tslib: 2.9.1
+      uni-string: 2.0.10
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  '@lazy-cjk/jp-table-convert@1.0.55(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/jp-table-comparison': 1.0.35(ts-toolbelt@9.6.0)
+      regexp-helper: 1.0.46
       tslib: 2.9.1
       uni-string: 2.0.10
     transitivePeerDependencies:
@@ -4159,7 +4233,13 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
+  '@lazy-cjk/regexp-range-table@1.0.11': {}
+
   '@lazy-cjk/static-build-zh-convert@1.0.58':
+    dependencies:
+      tslib: 2.9.1
+
+  '@lazy-cjk/static-build-zh-convert@1.0.61':
     dependencies:
       tslib: 2.9.1
 
@@ -4188,6 +4268,16 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
+  '@lazy-cjk/zh-convert@1.0.58(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/static-build-zh-convert': 1.0.61
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      regexp-helper: 1.0.46
+      tslib: 2.9.1
+      uni-string: 2.0.10
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   '@lazy-cjk/zh-slugify@1.0.93(ts-toolbelt@9.6.0)':
     dependencies:
       '@lazy-cjk/zh-table-greedy': 1.0.95(ts-toolbelt@9.6.0)
@@ -4207,7 +4297,26 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
+  '@lazy-cjk/zh-table-alias@1.0.72(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/jp-table-alias': 1.0.50(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh-convert': 1.0.58(ts-toolbelt@9.6.0)
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      deepmerge-plus: 4.0.1(ts-toolbelt@9.6.0)
+      ts-type: 3.0.19(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   '@lazy-cjk/zh-table-greedy@1.0.95(ts-toolbelt@9.6.0)':
+    dependencies:
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+      uni-string: 2.0.10
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  '@lazy-cjk/zh-table-greedy@1.0.97(ts-toolbelt@9.6.0)':
     dependencies:
       array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
       tslib: 2.9.1
@@ -4221,6 +4330,18 @@ snapshots:
       '@lazy-cjk/zh-convert': 1.0.55(ts-toolbelt@9.6.0)
       '@lazy-cjk/zh-table-alias': 1.0.69(ts-toolbelt@9.6.0)
       '@lazy-cjk/zh-table-greedy': 1.0.95(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+      uni-string: 2.0.10
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  '@lazy-cjk/zh-table-list@1.0.94(ts-toolbelt@9.6.0)':
+    dependencies:
+      '@lazy-cjk/jp-table-alias': 1.0.50(ts-toolbelt@9.6.0)
+      '@lazy-cjk/jp-table-convert': 1.0.55(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh-convert': 1.0.58(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh-table-alias': 1.0.72(ts-toolbelt@9.6.0)
+      '@lazy-cjk/zh-table-greedy': 1.0.97(ts-toolbelt@9.6.0)
       tslib: 2.9.1
       uni-string: 2.0.10
     transitivePeerDependencies:
@@ -6201,6 +6322,19 @@ snapshots:
 
   regenerate@1.5.0: {}
 
+  regexp-cjk@3.3.120(ts-toolbelt@9.6.0):
+    dependencies:
+      '@lazy-cjk/zh-table-list': 1.0.94(ts-toolbelt@9.6.0)
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      lodash: 4.18.1
+      regexp-helper: 1.0.46
+      regexp-parser-event: 1.1.50(ts-toolbelt@9.6.0)
+      regexp-parser-literal: 1.1.43(ts-toolbelt@9.6.0)
+      regexp-range: 2.0.10(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   regexp-helper-core@2.0.10: {}
 
   regexp-helper-core@2.0.13: {}
@@ -6211,9 +6345,52 @@ snapshots:
       regexp-support: 1.0.59
       tslib: 2.9.1
 
+  regexp-helper@1.0.46:
+    dependencies:
+      regexp-helper-core: 2.0.13
+      regexp-support: 1.0.62
+      tslib: 2.9.1
+
+  regexp-parser-event@1.1.50(ts-toolbelt@9.6.0):
+    dependencies:
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      regexp-parser-literal: 1.1.43(ts-toolbelt@9.6.0)
+      regexpp2: 1.3.38
+      ts-type: 3.0.19(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  regexp-parser-literal@1.1.43(ts-toolbelt@9.6.0):
+    dependencies:
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+      emoji-regex: 10.6.0
+      regexpp2: 1.3.38
+      tslib: 2.9.1
+      uni-string: 2.0.10
+    transitivePeerDependencies:
+      - ts-toolbelt
+
+  regexp-range@2.0.10(ts-toolbelt@9.6.0):
+    dependencies:
+      '@bluelovers/fill-range': 7.0.2
+      '@lazy-cjk/regexp-range-table': 1.0.11
+      array-hyper-unique: 2.1.10(ts-toolbelt@9.6.0)
+    transitivePeerDependencies:
+      - ts-toolbelt
+
   regexp-support@1.0.59:
     dependencies:
       sort-object-keys2: 3.0.10
+      tslib: 2.9.1
+
+  regexp-support@1.0.62:
+    dependencies:
+      sort-object-keys2: 3.0.10
+      tslib: 2.9.1
+
+  regexpp2@1.3.38:
+    dependencies:
       tslib: 2.9.1
 
   regexpu-core@4.8.0:

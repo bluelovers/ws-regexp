@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.0.0](https://github.com/bluelovers/ws-regexp/compare/execall2@2.0.29...execall2@3.0.0) (2026-11-14)
+
+
+
+### 🛠　Build System
+
+* **workspace:** 更新依賴版本並統一測試指令規範 ([14f8f6c](https://github.com/bluelovers/ws-regexp/commit/14f8f6c90eeb43b96e37faeb7a68cdbee9e63842))
+
+
+
 ## [2.0.29](https://github.com/bluelovers/ws-regexp/compare/execall2@2.0.28...execall2@2.0.29) (2026-09-06)
 
 

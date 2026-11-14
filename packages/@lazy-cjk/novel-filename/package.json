@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/novel-filename",
-  "version": "1.0.60",
+  "version": "2.0.0",
   "description": "小說檔名處理工具 (Novel filename processing tool)",
   "keywords": [
     "char",
@@ -85,8 +85,8 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/jp-table-convert": "^1.0.55",
-    "@lazy-cjk/zh-convert": "^1.0.58",
+    "@lazy-cjk/jp-table-convert": "^2.0.0",
+    "@lazy-cjk/zh-convert": "^2.0.0",
     "tslib": ">=2"
   },
   "publishConfig": {
