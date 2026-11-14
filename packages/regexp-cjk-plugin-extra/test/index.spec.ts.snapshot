@@ -1,0 +1,247 @@
+exports[`base > autoDeburr déjà vu / deja vu 1`] = `
+{}
+`;
+
+exports[`base > autoFullHaif <haif width space> / <full width space>> 1`] = `
+{}
+`;
+
+exports[`base > autoFullHaif a / Ａ 1`] = `
+{}
+`;
+
+exports[`base > autoFullHaif Ａ / a 1`] = `
+{}
+`;
+
+exports[`base > autoVoice か / が 1`] = `
+{}
+`;
+
+exports[`base > autoVoice ヘ / ペ 1`] = `
+{}
+`;
+
+exports[`escape > / /i 1`] = `
+{}
+`;
+
+exports[`escape > / /iu 1`] = `
+{}
+`;
+
+exports[`escape > / déjà =<>\\(\\)\\[\\] \\\\ \\/\\?\\.-\\+\\*vu[\\-]/iu 1`] = `
+{}
+`;
+
+exports[`escape > /-/i 1`] = `
+{}
+`;
+
+exports[`escape > /-/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\(/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\(/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\)/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\)/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\*/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\*/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\+/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\+/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\-/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\-/i 2`] = `
+{}
+`;
+
+exports[`escape > /\\./i 1`] = `
+{}
+`;
+
+exports[`escape > /\\./iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\//i 1`] = `
+{}
+`;
+
+exports[`escape > /\\//i 2`] = `
+{}
+`;
+
+exports[`escape > /\\//iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\//iu 2`] = `
+{}
+`;
+
+exports[`escape > /\\?/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\?/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\[/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\[/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\\\/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\\\/iu 1`] = `
+{}
+`;
+
+exports[`escape > /\\]/i 1`] = `
+{}
+`;
+
+exports[`escape > /\\]/iu 1`] = `
+{}
+`;
+
+exports[`escape > /　/i 1`] = `
+{}
+`;
+
+exports[`escape > /　/iu 1`] = `
+{}
+`;
+
+exports[`escape > /（/i 1`] = `
+{}
+`;
+
+exports[`escape > /（/iu 1`] = `
+{}
+`;
+
+exports[`escape > /）/i 1`] = `
+{}
+`;
+
+exports[`escape > /）/iu 1`] = `
+{}
+`;
+
+exports[`escape > /＊/i 1`] = `
+{}
+`;
+
+exports[`escape > /＊/iu 1`] = `
+{}
+`;
+
+exports[`escape > /＋/i 1`] = `
+{}
+`;
+
+exports[`escape > /＋/iu 1`] = `
+{}
+`;
+
+exports[`escape > /－/i 1`] = `
+{}
+`;
+
+exports[`escape > /－/i 2`] = `
+{}
+`;
+
+exports[`escape > /－/iu 1`] = `
+{}
+`;
+
+exports[`escape > /．/i 1`] = `
+{}
+`;
+
+exports[`escape > /．/iu 1`] = `
+{}
+`;
+
+exports[`escape > /／/i 1`] = `
+{}
+`;
+
+exports[`escape > /／/i 2`] = `
+{}
+`;
+
+exports[`escape > /／/iu 1`] = `
+{}
+`;
+
+exports[`escape > /／/iu 2`] = `
+{}
+`;
+
+exports[`escape > /？/i 1`] = `
+{}
+`;
+
+exports[`escape > /？/iu 1`] = `
+{}
+`;
+
+exports[`escape > /［/i 1`] = `
+{}
+`;
+
+exports[`escape > /［/iu 1`] = `
+{}
+`;
+
+exports[`escape > /＼/i 1`] = `
+{}
+`;
+
+exports[`escape > /＼/iu 1`] = `
+{}
+`;
+
+exports[`escape > /］/i 1`] = `
+{}
+`;
+
+exports[`escape > /］/iu 1`] = `
+{}
+`;

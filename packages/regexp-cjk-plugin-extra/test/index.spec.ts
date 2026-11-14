@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test, type TestContext } from 'node:test';
 import zhRegExp from 'regexp-cjk';
 import createZhRegExpPlugin, { IZhRegExpPluginOptions } from '../index';
 
@@ -71,11 +73,8 @@ describe(`base`, () => {
 		let { title, word_match, word, options } = conf;
 
 		// @ts-ignore
-		test(title, function ()
+		test(title, function (t: TestContext)
 		{
-			//console.log('it:inner', currentTest.title);
-			//console.log('it:inner', currentTest.fullTitle());
-
 			let re: RegExp;
 
 			if (typeof word === 'string')
@@ -97,13 +96,11 @@ describe(`base`, () => {
 			});
 			let expected = word_match;
 
-			//console.dir(actual);
+			t.assert.match(expected, actual);
+			t.assert.notStrictEqual(expected, source);
+			t.assert.notStrictEqual(actual.source, source);
 
-			expect(expected).toMatch(actual);
-			expect(expected).not.toEqual(source);
-			expect(actual.source).not.toEqual(source);
-
-			expect(actual).toMatchSnapshot();
+			t.assert.snapshot(actual);
 		});
 	}
 
@@ -403,7 +400,7 @@ describe(`escape`, () =>
 
 		let { title, input, expected } = conf;
 
-		test(String(title || input), () => {
+		test(String(title || input), (t: TestContext) => {
 
 			let source = input.source;
 
@@ -413,10 +410,10 @@ describe(`escape`, () =>
 				],
 			});
 
-			expect(actual.source).not.toEqual(source);
-			expect(actual.source).toEqual(expected);
+			t.assert.notStrictEqual(actual.source, source);
+			t.assert.strictEqual(actual.source, expected);
 
-			expect(actual).toMatchSnapshot();
+			t.assert.snapshot(actual);
 
 		});
 

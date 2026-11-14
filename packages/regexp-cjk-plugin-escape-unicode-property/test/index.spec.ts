@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import _zhRegExp from 'regexp-cjk';
 import createZhRegExpCorePlugin from '../index';
 
@@ -18,19 +20,18 @@ let zhRegExp: typeof _zhRegExp = _zhRegExp.use({
 	],
 });
 
-test(`[中文\\p{Punctuation}]`, () =>
+test(`[中文\\p{Punctuation}]`, (t: TestContext) =>
 {
 
 	let actual = new zhRegExp(`[中文\\p{Punctuation}]`);
 
-	expect('中').toMatch(actual);
-	expect('文').toMatch(actual);
-	expect(',').toMatch(actual);
-	expect('，').toMatch(actual);
-	expect('p').not.toMatch(actual);
-	expect('P').not.toMatch(actual);
+	t.assert.match('中', actual);
+	t.assert.match('文', actual);
+	t.assert.match(',', actual);
+	t.assert.match('，', actual);
+	t.assert.doesNotMatch('p', actual);
+	t.assert.doesNotMatch('P', actual);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });
-

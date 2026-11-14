@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test, type TestContext } from 'node:test';
 import novelPatternSplit, { INovelPatternSplitOptions } from '../core';
 
 describe(`novelPatternSplit`, () =>
@@ -37,15 +39,14 @@ describe(`novelPatternSplit`, () =>
 
 	tests.forEach(function (testcase)
 	{
-		test(String(testcase[0][0]), () =>
+		test(String(testcase[0][0]), (t: TestContext) =>
 		{
 
 			let actual = novelPatternSplit(...testcase[0]);
 			let expected = testcase[1];
 
-			expect(actual).toStrictEqual(expected);
-			//expect(actual).toBeInstanceOf(Date);
-			expect(actual).toMatchSnapshot();
+			t.assert.deepStrictEqual(actual, expected);
+			t.assert.snapshot(actual);
 
 		});
 	})
@@ -104,15 +105,14 @@ describe(`breakingMode: true`, () =>
 
 	tests.forEach(function (testcase)
 	{
-		test(String(testcase[0][0]), () =>
+		test(String(testcase[0][0]), (t: TestContext) =>
 		{
 
 			let actual = novelPatternSplit(...testcase[0]);
 			let expected = testcase[1];
 
-			expect(actual).toStrictEqual(expected);
-			//expect(actual).toBeInstanceOf(Date);
-			expect(actual).toMatchSnapshot();
+			t.assert.deepStrictEqual(actual, expected);
+			t.assert.snapshot(actual);
 
 		});
 	})

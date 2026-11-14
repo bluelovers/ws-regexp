@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import { escape, unescape } from '../index';
 
 const text = `
@@ -10,21 +12,21 @@ const text = `
 廢物裸體果體我無法克制自己對她的不滿，於是出聲說道
 `;
 
-test(`escape`, () =>
+test(`escape`, (t: TestContext) =>
 {
 
 	let actual = escape(text);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });
 
-test(`escape`, () =>
+test(`escape`, (t: TestContext) =>
 {
 
 	let s = escape(text);
 	let actual = unescape(s);
 
-	expect(actual).toMatchSnapshot();
+	t.assert.snapshot(actual);
 
 });

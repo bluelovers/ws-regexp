@@ -1,6 +1,8 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import regexpClassToObject from '../index';
 
-test(`regexpClassToObject`, () =>
+test(`regexpClassToObject`, (t: TestContext) =>
 {
 
 	let actual = regexpClassToObject(/[\u200b-\u200f\ufeff\u2060]/ug)
@@ -8,10 +10,9 @@ test(`regexpClassToObject`, () =>
 
 	let re = actual.toRegExp();
 
-	expect(re).toBeInstanceOf(RegExp);
+	t.assert.ok(re instanceof RegExp);
 
-	expect(actual).toMatchSnapshot();
-	expect(re).toMatchSnapshot();
+	t.assert.snapshot(actual);
+	t.assert.snapshot(re);
 
 });
-

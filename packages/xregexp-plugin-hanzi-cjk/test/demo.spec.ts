@@ -1,7 +1,9 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import XRegExp from 'xregexp';
 import addSupportToXRegExp, { isInstalled } from '../index';
 
-test(`demo`, () =>
+test(`demo`, (t: TestContext) =>
 {
 
 	let actual = addSupportToXRegExp();
@@ -9,8 +11,8 @@ test(`demo`, () =>
 
 	console.dir(actual);
 
-	expect(actual).toStrictEqual(expected);
-	expect(isInstalled(XRegExp)).toBeTruthy();
+	t.assert.strictEqual(actual, expected);
+	t.assert.ok(isInstalled(XRegExp));
 
 	let source = '(の|像)';
 
@@ -18,12 +20,10 @@ test(`demo`, () =>
 
 	console.dir(actual2);
 
-	expect(actual2.source).not.toStrictEqual(source)
+	t.assert.notStrictEqual(actual2.source, source);
+	t.assert.match(actual2.source, /^\(\[.+\]\)$/);
 
-	expect(actual2.source).toMatch(/^\(\[.+\]\)$/)
-
-	expect('象').toMatch(actual2)
-	expect('的').toMatch(actual2)
+	t.assert.match('象', actual2);
+	t.assert.match('的', actual2);
 
 });
-

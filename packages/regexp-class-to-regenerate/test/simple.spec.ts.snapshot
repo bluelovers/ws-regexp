@@ -1,0 +1,18 @@
+exports[`regexpClassToObject 1`] = `
+{
+  "data": [
+    8203,
+    8205,
+    8206,
+    8208,
+    8288,
+    8289,
+    65279,
+    65280
+  ]
+}
+`;
+
+exports[`regexpClassToObject 2`] = `
+{}
+`;

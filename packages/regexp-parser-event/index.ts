@@ -4,7 +4,7 @@ import { EventEmitter } from 'events';
 import { array_unique } from 'array-hyper-unique';
 import { ITSPartialRecord, ITSOverwrite } from 'ts-type';
 
-import Parser, {
+import {
 	astToString,
 	fakePatternToRegExpLiteral,
 	parseFlags,
