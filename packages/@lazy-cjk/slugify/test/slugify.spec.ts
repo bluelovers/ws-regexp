@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { test, type TestContext } from 'node:test';
 import slugify, { transliterate } from '../index';
 import { IOptionsSlugify } from '../lib/types';
 
@@ -22,7 +24,7 @@ _testFn(slugify, {
 
 function _testFn(fn: typeof transliterate | typeof slugify, opts: IOptionsSlugify = {})
 {
-	test(`${fn.name}: ${JSON.stringify(opts)}`, () =>
+	test(`${fn.name}: ${JSON.stringify(opts)}`, (t: TestContext) =>
 	{
 		let actual = fn(word, opts);
 
@@ -32,8 +34,7 @@ function _testFn(fn: typeof transliterate | typeof slugify, opts: IOptionsSlugif
 		});
 		console.log(actual);
 
-		expect(actual).not.toStrictEqual(word);
-
-		expect(actual).toMatchSnapshot();
+		t.assert.notStrictEqual(actual, word);
+		t.assert.snapshot(actual);
 	})
 }

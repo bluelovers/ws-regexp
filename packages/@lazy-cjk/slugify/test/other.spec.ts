@@ -1,3 +1,5 @@
+/// <reference types="node" />
+import { describe, test, type TestContext } from 'node:test';
 import slugify from '../index';
 
 import emoji from 'emoji.json';
@@ -9,16 +11,15 @@ describe(`emoji`, () =>
 		.forEach(({ char, name }) =>
 		{
 
-			test(`${char} ${name}`, () =>
+			test(`${char} ${name}`, (t: TestContext) =>
 			{
 
 				let actual = slugify(char, {
 					emoji: true,
 				});
 
-				expect(actual).not.toStrictEqual(char);
-
-				expect(actual).toMatchSnapshot();
+				t.assert.notStrictEqual(actual, char);
+				t.assert.snapshot(actual);
 
 			});
 
