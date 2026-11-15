@@ -22,7 +22,9 @@ import {
 import { IOptions as IOptionsZhTable } from '@lazy-cjk/zh-table-list';
 import { mergeOptions, getSettingOptions, mergeOptions2 } from './lib/mergeOptions';
 import { parseRegularExpressionString } from './lib/getSource';
-export * from './version';
+import { version } from './version';
+
+export { version }
 
 export { ParserEventEmitterEvent, ParserEventEmitter, INodeInput, IParserEventEmitterListener, IAstToStringOptions }
 
@@ -160,7 +162,7 @@ export class zhRegExp extends RegExp
 
 	static get version(): string
 	{
-		return require('./package.json').version
+		return version
 	}
 }
 

@@ -3,8 +3,7 @@
  * Created by user on 2018/1/31/031.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.parseRegularExpressionString = exports.create = exports.zhRegExp = exports.defaultOptions = exports.ParserEventEmitter = exports.ParserEventEmitterEvent = void 0;
-const tslib_1 = require("tslib");
+exports.parseRegularExpressionString = exports.create = exports.zhRegExp = exports.defaultOptions = exports.ParserEventEmitter = exports.ParserEventEmitterEvent = exports.version = void 0;
 const regexp_parser_event_1 = require("regexp-parser-event");
 Object.defineProperty(exports, "ParserEventEmitter", { enumerable: true, get: function () { return regexp_parser_event_1.ParserEventEmitter; } });
 Object.defineProperty(exports, "ParserEventEmitterEvent", { enumerable: true, get: function () { return regexp_parser_event_1.ParserEventEmitterEvent; } });
@@ -12,7 +11,8 @@ const core_1 = require("./lib/core");
 const mergeOptions_1 = require("./lib/mergeOptions");
 const getSource_1 = require("./lib/getSource");
 Object.defineProperty(exports, "parseRegularExpressionString", { enumerable: true, get: function () { return getSource_1.parseRegularExpressionString; } });
-tslib_1.__exportStar(require("./version"), exports);
+const version_1 = require("./version");
+Object.defineProperty(exports, "version", { enumerable: true, get: function () { return version_1.version; } });
 /**
  * @deprecated
  */
@@ -62,7 +62,7 @@ class zhRegExp extends RegExp {
         return (0, getSource_1.parseRegularExpressionString)(str);
     }
     static get version() {
-        return require('./package.json').version;
+        return version_1.version;
     }
 }
 exports.zhRegExp = zhRegExp;

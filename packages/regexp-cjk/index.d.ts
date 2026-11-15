@@ -6,7 +6,8 @@ import { INodeInput, IParserEventEmitterListener, ParserEventEmitter, ParserEven
 import { ICoreHandlerReturn, IOptions, IOptionsCore, IOptionsInput, IOptionsOn, IOptionsRuntime, IRegExpUserInput, SymDefaults } from './lib/core';
 import { IOptions as IOptionsZhTable } from '@lazy-cjk/zh-table-list';
 import { parseRegularExpressionString } from './lib/getSource';
-export * from './version';
+import { version } from './version';
+export { version };
 export { ParserEventEmitterEvent, ParserEventEmitter, INodeInput, IParserEventEmitterListener, IAstToStringOptions };
 export { IOptions, IOptionsRuntime, IOptionsInput, ICoreHandlerReturn, IOptionsOn, IOptionsCore };
 export { IOptionsZhTable };
