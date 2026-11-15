@@ -81,7 +81,7 @@
     "npm:publish:lerna": "lerna publish --yes --cd-version patch",
     "preversion": "pnpm run test && pnpm run build-table:commit",
     "prepublish:lockfile": "sync-lockfile .",
-    "prepublishOnly_": "pnpm run test",
+    "prepublishOnly": "tsx ./test/script/sync-version.ts && git commit -m \"chore: sync version\" ./version.js",
     "postpublish": "pnpm run postpublishOnly:add",
     "postpublish_": "git commit -m \"chore(release): publish\" .",
     "postpublishOnly:add": "pnpm -w run postpublishOnly:add cjk-conv",
