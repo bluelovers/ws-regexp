@@ -1,12 +1,12 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 const tslib_1 = require("tslib");
-const strtable_1 = require("../lib/util/strtable");
-const table_1 = require("../lib/zh/convert/table");
-const min_1 = require("../lib/zh/convert/min");
+const strtable_1 = require("@lazy-cjk/util/strtable");
+const table_1 = require("@lazy-cjk/zh-convert-table/table");
+const const_1 = require("@lazy-cjk/zh-convert/lib/min/const");
 const fs_extra_1 = tslib_1.__importDefault(require("fs-extra"));
 const path_1 = tslib_1.__importDefault(require("path"));
-const table_plus_1 = require("../lib/zh/convert/table_plus");
+const table_plus_1 = require("@lazy-cjk/zh-convert-table/table_plus");
 let build_path = path_1.default.join(__dirname, '../build');
 (async () => {
     await build('table_tw2cn', table_1.table_tw2cn, table_plus_1.table_tw2cn_plus);
@@ -24,7 +24,7 @@ async function buildDebug(name, table1, table2, table_plus, table_min_plus) {
     })
         .reduce(function (a, b) {
         let [from, to] = b;
-        if (min_1.SAFE_MODE_CHAR_MIN.includes(from) || from !== table2[to] || table2[from] || (to in table1 && (table1[to] != from))) {
+        if (const_1.SAFE_MODE_CHAR_MIN.includes(from) || from !== table2[to] || table2[from] || (to in table1 && (table1[to] != from))) {
             a.unsafe[from] = to;
         }
         else {

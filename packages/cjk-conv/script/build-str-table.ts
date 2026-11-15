@@ -1,9 +1,9 @@
-import { toStrTable, toStrTableArray } from '../lib/util/strtable';
-import { table_tw2cn, table_cn2tw } from '../lib/zh/convert/table';
-import { SAFE_MODE_CHAR_MIN } from '../lib/zh/convert/min';
+import { toStrTable, toStrTableArray } from '@lazy-cjk/util/strtable';
+import { table_tw2cn, table_cn2tw } from '@lazy-cjk/zh-convert-table/table';
+import { SAFE_MODE_CHAR_MIN } from '@lazy-cjk/zh-convert/lib/min/const';
 import fs from 'fs-extra';
 import path from 'path';
-import { table_cn2tw_plus, table_tw2cn_plus, table_cn2tw_min_plus, table_tw2cn_min_plus } from '../lib/zh/convert/table_plus';
+import { table_cn2tw_plus, table_tw2cn_plus, table_cn2tw_min_plus, table_tw2cn_min_plus } from '@lazy-cjk/zh-convert-table/table_plus';
 
 let build_path = path.join(__dirname, '../build');
 
