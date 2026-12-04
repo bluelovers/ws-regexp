@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/xregexp-plugin-hanzi-cjk@2.0.0...xregexp-plugin-hanzi-cjk@2.0.1) (2026-12-04)
+
+**Note:** Version bump only for package xregexp-plugin-hanzi-cjk
+
+
+
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/xregexp-plugin-hanzi-cjk@1.0.59...xregexp-plugin-hanzi-cjk@2.0.0) (2026-11-14)
 
 

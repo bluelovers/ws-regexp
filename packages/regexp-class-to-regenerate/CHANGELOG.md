@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/regexp-class-to-regenerate@2.0.0...regexp-class-to-regenerate@2.0.1) (2026-12-04)
+
+
+
+### 🛠　Build System
+
+* 更新依賴套件並優化版本發佈流程 ([4cf2056](https://github.com/bluelovers/ws-regexp/commit/4cf205615a315226c9f153c8e2824d0acdbbfe95))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/regexp-class-to-regenerate@1.0.45...regexp-class-to-regenerate@2.0.0) (2026-11-14)
 
 

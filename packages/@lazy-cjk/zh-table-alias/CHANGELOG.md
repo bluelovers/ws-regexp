@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-alias@2.0.0...@lazy-cjk/zh-table-alias@2.0.1) (2026-12-04)
+
+
+
+### 🐛　Bug Fixes
+
+* **test-scripts:** 強化快取讀取錯誤處理機制 ([f6bb684](https://github.com/bluelovers/ws-regexp/commit/f6bb684d825fa29e2ae806c1a4fa4408dcd81b88))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-alias@1.0.72...@lazy-cjk/zh-table-alias@2.0.0) (2026-11-14)
 
 

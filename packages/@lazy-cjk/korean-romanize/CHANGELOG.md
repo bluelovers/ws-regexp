@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/korean-romanize@2.0.0...@lazy-cjk/korean-romanize@2.0.1) (2026-12-04)
+
+
+
+### 📦　Code Refactoring
+
+* **cjk-conv:** 改進版本同步機制 ([0b03167](https://github.com/bluelovers/ws-regexp/commit/0b03167ef7d701f293060f37ae1eb97e43074be0))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/korean-romanize@1.0.33...@lazy-cjk/korean-romanize@2.0.0) (2026-11-14)
 
 

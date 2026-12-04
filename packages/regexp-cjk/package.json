@@ -1,6 +1,6 @@
 {
   "name": "regexp-cjk",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "Generate JavaScript-compatible regular expressions with chinese/jp/zh/cn",
   "keywords": [
     "big5",
@@ -98,8 +98,8 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/zh-table-greedy": "^2.0.0",
-    "@lazy-cjk/zh-table-list": "^2.0.0",
+    "@lazy-cjk/zh-table-greedy": "^2.0.1",
+    "@lazy-cjk/zh-table-list": "^2.0.1",
     "array-hyper-unique": "^2.1.10",
     "lodash": "^4.18.1",
     "regexp-helper": "^2.0.0",

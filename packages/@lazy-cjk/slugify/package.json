@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/slugify",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Unicode to Latin transliteration + slugify module",
   "keywords": [
     "char",
@@ -87,8 +87,8 @@
     "@lazy-cjk/cns-11643": "^2.0.0",
     "@lazy-cjk/emoji-regex": "^2.0.0",
     "@lazy-cjk/japanese": "^2.0.0",
-    "@lazy-cjk/korean-romanize": "^2.0.0",
-    "@lazy-cjk/zh-slugify": "^2.0.0",
+    "@lazy-cjk/korean-romanize": "^2.0.1",
+    "@lazy-cjk/zh-slugify": "^2.0.1",
     "@regexp-cjk/regex-pinyin": "^2.0.0",
     "@sindresorhus/transliterate": "<1",
     "emoji.json": "^16.0.0",

@@ -1,6 +1,6 @@
 {
   "name": "regexp-cjk-with-plugin-enabled",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "zhRegExp from all plugin enabled with unsafe options",
   "keywords": [
     "big5",
@@ -120,7 +120,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "regexp-cjk": "^4.0.0",
+    "regexp-cjk": "^4.0.1",
     "regexp-cjk-plugin-escape-unicode-property": "^2.0.0",
     "regexp-cjk-plugin-extra": "^2.0.0",
     "tslib": ">=2"

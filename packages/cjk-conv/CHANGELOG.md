@@ -3,6 +3,28 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/cjk-conv@2.0.0...cjk-conv@2.0.1) (2026-12-04)
+
+
+
+### 📦　Code Refactoring
+
+* **cjk-conv:** 改進版本同步機制 ([0b03167](https://github.com/bluelovers/ws-regexp/commit/0b03167ef7d701f293060f37ae1eb97e43074be0))
+* **regexp-cjk:** 優化版本匯出方式並移除舊版測試 ([e1ce8ed](https://github.com/bluelovers/ws-regexp/commit/e1ce8edd6ecdb75c1adc577bfe2217e35c4d4b15))
+
+
+### ♻️　Chores
+
+* sync version ([d28580c](https://github.com/bluelovers/ws-regexp/commit/d28580c5f4701e757835a36cf5b3fca0f2bcc5c8))
+* sync version ([b4fbf1a](https://github.com/bluelovers/ws-regexp/commit/b4fbf1a28c1839c9f64763770c487e5bb354f8dc))
+* **cjk-conv:** 優化發佈前版本同步指令 ([88b7244](https://github.com/bluelovers/ws-regexp/commit/88b724498b2a762d1b6701e541b7bf31ecc46a39))
+
+
+### 🔖　Miscellaneous
+
+* . ([4c34bff](https://github.com/bluelovers/ws-regexp/commit/4c34bffc613a6195101b77dc65ffb3a233e5e8eb))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/cjk-conv@1.2.153...cjk-conv@2.0.0) (2026-11-14)
 
 

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/@node-novel/pattern-split@2.0.0...@node-novel/pattern-split@2.0.1) (2026-12-04)
+
+**Note:** Version bump only for package @node-novel/pattern-split
+
+
+
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@node-novel/pattern-split@1.1.82...@node-novel/pattern-split@2.0.0) (2026-11-14)
 
 

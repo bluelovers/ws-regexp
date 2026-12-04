@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/jp-table-alias",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "日文漢字別名對照表 (Japanese kanji alias mapping table)",
   "keywords": [
     "char",
@@ -86,7 +86,7 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/jp-table-convert": "^2.0.0",
+    "@lazy-cjk/jp-table-convert": "^2.0.1",
     "array-hyper-unique": "^2.1.10",
     "tslib": ">=2"
   },

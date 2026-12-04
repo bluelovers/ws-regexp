@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-greedy@2.0.0...@lazy-cjk/zh-table-greedy@2.0.1) (2026-12-04)
+
+
+
+### ✨　Features
+
+* **zh-table-greedy:** zh-table-greedy 惑|或 ([a0693be](https://github.com/bluelovers/ws-regexp/commit/a0693bef277eab7d06ea1821061fee85a4e92b0b))
+
+
+### 📦　Code Refactoring
+
+* **zh-table-greedy:** 優化測試腳本的快取生成與讀取機制 ([a4eed66](https://github.com/bluelovers/ws-regexp/commit/a4eed66d873d54d27595603fb31817d6d670f0f8))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/@lazy-cjk/zh-table-greedy@1.0.97...@lazy-cjk/zh-table-greedy@2.0.0) (2026-11-14)
 
 
