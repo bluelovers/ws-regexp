@@ -4,7 +4,7 @@
 
 import { crossSpawnGitAsync } from '@git-lazy/spawn';
 import { join } from 'path';
-import { outputJSON } from 'fs-extra';
+import { outputJSON, readJSON } from 'fs-extra';
 import { getCachedKeys } from './util';
 
 const __root = join(__dirname, '../..');
@@ -19,9 +19,16 @@ const __root = join(__dirname, '../..');
 	let old: {
 			table_jp: string[],
 			table_plus: string[],
-		} = await import(_cache_file)
+		} = await readJSON(_cache_file)
 		.then(m => m.default || m)
 		.catch(e => {
+			// 只有首次建立 cache 時才允許從空表開始；其餘錯誤必須中斷，
+			// 否則 _init 會被誤設、整段 diff 被跳過，commit 訊息漏掉所有新 key
+			if (e?.code !== 'ENOENT')
+			{
+				throw e;
+			}
+
 			_init = true;
 
 			return {

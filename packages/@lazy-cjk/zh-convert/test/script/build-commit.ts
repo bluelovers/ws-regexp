@@ -25,6 +25,13 @@ interface IOldKeysCache
 		// @ts-ignore
 		.then(m => m.default || m)
 		.catch(e => {
+			// 只有首次建立 cache 時才允許從空表開始；其餘錯誤必須中斷，
+			// 否則全部 key 會被誤判為新增，commit 訊息寫入所有字串
+			if (e?.code !== 'ENOENT')
+			{
+				throw e;
+			}
+
 			console.error(e);
 			return {
 				table_cn2tw: [] as string[],
@@ -40,6 +47,11 @@ interface IOldKeysCache
 		// @ts-ignore
 		.then(m => m.default || m)
 		.catch(e => {
+			if (e?.code !== 'ENOENT')
+			{
+				throw e;
+			}
+
 			console.error(e);
 			return {
 				table_cn2tw: {},
