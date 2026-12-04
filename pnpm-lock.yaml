@@ -722,6 +722,9 @@ importers:
 
   packages/regexp-cjk:
     dependencies:
+      '@lazy-cjk/zh-table-greedy':
+        specifier: ^2.0.0
+        version: link:../@lazy-cjk/zh-table-greedy
       '@lazy-cjk/zh-table-list':
         specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-table-list
@@ -746,6 +749,10 @@ importers:
       tslib:
         specifier: '>=2'
         version: 2.8.1
+    devDependencies:
+      regexpp2:
+        specifier: ^2.0.0
+        version: link:../regexpp2
 
   packages/regexp-cjk-plugin-escape-unicode-property:
     dependencies:

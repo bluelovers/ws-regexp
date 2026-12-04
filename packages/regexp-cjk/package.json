@@ -94,10 +94,11 @@
     "postpublish": "pnpm run postpublishOnly:add",
     "postpublishOnly:add": "pnpm -w run postpublishOnly:add regexp-cjk",
     "ncu": "yarn-tool ncu -u",
-    "sort-package-json": "npx yarn-tool sort",
+    "sort-package-json": "yarn-tool sort",
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
+    "@lazy-cjk/zh-table-greedy": "^2.0.0",
     "@lazy-cjk/zh-table-list": "^2.0.0",
     "array-hyper-unique": "^2.1.10",
     "lodash": "^4.18.1",
@@ -106,6 +107,9 @@
     "regexp-parser-literal": "^2.0.0",
     "regexp-range": "^3.0.0",
     "tslib": ">=2"
+  },
+  "devDependencies": {
+    "regexpp2": "^2.0.0"
   },
   "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f"
 }

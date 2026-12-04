@@ -22,7 +22,7 @@ allowBuilds:
   core-js-pure: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - '@bluelovers/jest-config@1.1.19'
-  - '@eslint/config-array@0.23.6'
-  - eslint@10.15.0
-  - jest-cache-directory@1.0.10
+  - '@bluelovers/jest-config'
+  - '@eslint/config-array'
+  - eslint
+  - jest-cache-directory
