@@ -1930,6 +1930,13 @@ exports[`validate char of map 悚|耸|聳 1`] = `
 ]
 `;
 
+exports[`validate char of map 惑|或 1`] = `
+[
+  "惑",
+  "或",
+]
+`;
+
 exports[`validate char of map 慌|荒 1`] = `
 [
   "慌",

@@ -411,4 +411,7 @@ export const _greedyTableCacheRegexp: readonly (readonly [RegExp, string])[] = [
 	// https://github.com/bluelovers/ws-regexp/pull/3
 	[/[暨曁及]/ug, '及'],
 
+	// https://zh.wiktionary.org/wiki/%E6%83%91
+	[/[惑或]/ug, '惑'],
+
 ]

@@ -329,5 +329,7 @@ exports._greedyTableCacheRegexp = [
     [/[薫薰燻熏]/ug, '熏'],
     // https://github.com/bluelovers/ws-regexp/pull/3
     [/[暨曁及]/ug, '及'],
+    // https://zh.wiktionary.org/wiki/%E6%83%91
+    [/[惑或]/ug, '惑'],
 ];
 //# sourceMappingURL=re.js.map
