@@ -60,8 +60,8 @@
     "regexp-parser-event": "^2.0.0",
     "tslib": ">=2"
   },
-  "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f",
   "devDependencies": {
     "regexpp2": "^2.0.0"
-  }
+  },
+  "gitHead": "2f4c49beba2a9840ad9c5730a13ede00355da70f"
 }
