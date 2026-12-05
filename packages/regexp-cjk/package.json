@@ -90,7 +90,7 @@
     "test:tsd": "ynpx tsd",
     "npm:publish": "npm publish",
     "preversion": "pnpm run test",
-    "prepublishOnly": "tsx ./test/script/sync-version.ts && git commit -m \"chore: sync version\" ./version.js",
+    "version": "tsx ./test/script/sync-version.ts && git commit -m \"chore: sync version\" ./version.js & echo Version synced",
     "postpublish": "pnpm run postpublishOnly:add",
     "postpublishOnly:add": "pnpm -w run postpublishOnly:add regexp-cjk",
     "ncu": "yarn-tool ncu -u",
