@@ -185,7 +185,7 @@ importers:
   packages/@lazy-cjk/jp-table-alias:
     dependencies:
       '@lazy-cjk/jp-table-convert':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -207,10 +207,10 @@ importers:
         version: 1.0.35
     devDependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-alias
       '@lazy-cjk/sort':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../sort
       crlf-normalize:
         specifier: ^1.0.26
@@ -219,10 +219,10 @@ importers:
   packages/@lazy-cjk/jp-table-convert:
     dependencies:
       '@lazy-cjk/jp-table-comparison':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-comparison
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../../regexp-helper
       tslib:
         specifier: '>=2'
@@ -270,10 +270,10 @@ importers:
   packages/@lazy-cjk/novel-filename:
     dependencies:
       '@lazy-cjk/jp-table-convert':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-convert
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../zh-convert
       tslib:
         specifier: '>=2'
@@ -300,7 +300,7 @@ importers:
         specifier: ^2.0.1
         version: link:../korean-romanize
       '@lazy-cjk/zh-slugify':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-slugify
       '@regexp-cjk/regex-pinyin':
         specifier: ^2.0.0
@@ -315,7 +315,7 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../../regexp-helper
       transliteration:
         specifier: ^2.7.0
@@ -337,7 +337,7 @@ importers:
         specifier: ^2.0.17
         version: 2.0.17
       '@lazy-cjk/zh-slugify':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-slugify
       tslib:
         specifier: '>=2'
@@ -353,7 +353,7 @@ importers:
         specifier: ^2.0.0
         version: link:../util
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../zh-convert
       '@lazy-cjk/zh-convert-table':
         specifier: ^2.0.0
@@ -371,13 +371,13 @@ importers:
   packages/@lazy-cjk/zh-convert:
     dependencies:
       '@lazy-cjk/static-build-zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../static-build-zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../../regexp-helper
       tslib:
         specifier: '>=2'
@@ -406,10 +406,10 @@ importers:
   packages/@lazy-cjk/zh-slugify:
     dependencies:
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-table-greedy
       '@lazy-cjk/zh-table-list':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-table-list
       tslib:
         specifier: '>=2'
@@ -418,10 +418,10 @@ importers:
   packages/@lazy-cjk/zh-table-alias:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-alias
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -437,7 +437,7 @@ importers:
         version: 2.8.1
     devDependencies:
       '@lazy-cjk/sort':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../sort
 
   packages/@lazy-cjk/zh-table-greedy:
@@ -453,25 +453,25 @@ importers:
         version: 2.0.10
     devDependencies:
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../../regexp-helper
 
   packages/@lazy-cjk/zh-table-list:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-alias
       '@lazy-cjk/jp-table-convert':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../jp-table-convert
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../zh-convert
       '@lazy-cjk/zh-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-table-alias
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../zh-table-greedy
       array-hyper-unique:
         specifier: ^2.1.10
@@ -489,7 +489,7 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       regexp-cjk:
-        specifier: ^4.0.1
+        specifier: ^4.0.2
         version: link:../../regexp-cjk
       regexp-parser-literal:
         specifier: ^2.0.0
@@ -618,40 +618,40 @@ importers:
   packages/cjk-conv:
     dependencies:
       '@lazy-cjk/jp-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/jp-table-alias
       '@lazy-cjk/jp-table-comparison':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/jp-table-comparison
       '@lazy-cjk/jp-table-convert':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/jp-table-convert
       '@lazy-cjk/jp-table-voice':
         specifier: ^2.0.0
         version: link:../@lazy-cjk/jp-table-voice
       '@lazy-cjk/novel-filename':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/novel-filename
       '@lazy-cjk/util':
         specifier: ^2.0.0
         version: link:../@lazy-cjk/util
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../@lazy-cjk/zh-convert
       '@lazy-cjk/zh-convert-table':
         specifier: ^2.0.0
         version: link:../@lazy-cjk/zh-convert-table
       '@lazy-cjk/zh-slugify':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-slugify
       '@lazy-cjk/zh-table-alias':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-alias
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-greedy
       '@lazy-cjk/zh-table-list':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-list
       array-hyper-unique:
         specifier: ^2.1.10
@@ -669,7 +669,7 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@lazy-cjk/zh-convert':
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../@lazy-cjk/zh-convert
       array-hyper-unique:
         specifier: ^2.1.10
@@ -723,10 +723,10 @@ importers:
   packages/regexp-cjk:
     dependencies:
       '@lazy-cjk/zh-table-greedy':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-greedy
       '@lazy-cjk/zh-table-list':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-list
       array-hyper-unique:
         specifier: ^2.1.10
@@ -735,7 +735,7 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../regexp-helper
       regexp-parser-event:
         specifier: ^2.0.0
@@ -808,7 +808,7 @@ importers:
   packages/regexp-cjk-with-plugin-enabled:
     dependencies:
       regexp-cjk:
-        specifier: ^4.0.1
+        specifier: ^4.0.2
         version: link:../regexp-cjk
       regexp-cjk-plugin-escape-unicode-property:
         specifier: ^2.0.0
@@ -964,7 +964,7 @@ importers:
   packages/xregexp-plugin-hanzi-cjk:
     dependencies:
       '@lazy-cjk/zh-table-list':
-        specifier: ^2.0.1
+        specifier: ^2.0.2
         version: link:../@lazy-cjk/zh-table-list
       '@regexp-cjk/create-xregexp':
         specifier: ^2.0.0
@@ -973,7 +973,7 @@ importers:
         specifier: ^2.0.0
         version: link:../@regexp-cjk/is-xregexp
       regexp-helper:
-        specifier: ^2.0.0
+        specifier: ^2.0.1
         version: link:../regexp-helper
       tslib:
         specifier: '>=2'

@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.1](https://github.com/bluelovers/ws-regexp/compare/regexp-helper@2.0.0...regexp-helper@2.0.1) (2026-12-05)
+
+
+
+### 🛠　Build System
+
+* **regexp-helper:** 新增 ts-type 依賴 ([5796d7a](https://github.com/bluelovers/ws-regexp/commit/5796d7a3159437359cbce727079bae1c5ac520ed))
+
+
 # [2.0.0](https://github.com/bluelovers/ws-regexp/compare/regexp-helper@1.0.46...regexp-helper@2.0.0) (2026-11-14)
 
 

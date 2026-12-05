@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.2](https://github.com/bluelovers/ws-regexp/compare/regexp-cjk@4.0.1...regexp-cjk@4.0.2) (2026-12-05)
+
+
+
+### ♻️　Chores
+
+* sync version ([6bffbb0](https://github.com/bluelovers/ws-regexp/commit/6bffbb082e96ba4ba56d6de5f57f78e1fad1a999))
+* sync version ([cb8a490](https://github.com/bluelovers/ws-regexp/commit/cb8a4907b18ce9e85a179e6a0c8f0d9286e91658))
+* **deps:** 更新 cjk-conv 與 regexp-cjk 的 package.json 配置 ([6225282](https://github.com/bluelovers/ws-regexp/commit/6225282b646442b48e88065ea7fc21b497ae2979))
+
+
 ## [4.0.1](https://github.com/bluelovers/ws-regexp/compare/regexp-cjk@4.0.0...regexp-cjk@4.0.1) (2026-12-04)
 
 

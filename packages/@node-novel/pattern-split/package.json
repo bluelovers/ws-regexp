@@ -1,6 +1,6 @@
 {
   "name": "@node-novel/pattern-split",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "try output RegExp Pattern as readable string list",
   "keywords": [
     "regexp",
@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "array-hyper-unique": "^2.1.10",
-    "regexp-cjk": "^4.0.1",
+    "regexp-cjk": "^4.0.2",
     "regexp-parser-literal": "^2.0.0",
     "regexpp2": "^2.0.0",
     "tslib": ">=2"

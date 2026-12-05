@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/zh-convert",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "中文簡繁轉換工具 (Chinese simplified/traditional conversion tool)",
   "keywords": [
     "char",
@@ -85,9 +85,9 @@
     "tsc:showConfig": "ynpx get-current-tsconfig -p"
   },
   "dependencies": {
-    "@lazy-cjk/static-build-zh-convert": "^2.0.0",
+    "@lazy-cjk/static-build-zh-convert": "^2.0.1",
     "array-hyper-unique": "^2.1.10",
-    "regexp-helper": "^2.0.0",
+    "regexp-helper": "^2.0.1",
     "tslib": ">=2",
     "uni-string": "^2.0.10"
   },

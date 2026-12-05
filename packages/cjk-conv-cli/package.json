@@ -1,6 +1,6 @@
 {
   "name": "cjk-conv-cli",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "cli version for cjk-conv ( cn2tw_min, tw2cn_min, cn2tw, tw2cn )",
   "keywords": [
     "char",
@@ -71,7 +71,7 @@
   },
   "dependencies": {
     "@bluelovers/fast-glob": "^3.0.4",
-    "@lazy-cjk/zh-convert": "^2.0.0",
+    "@lazy-cjk/zh-convert": "^2.0.1",
     "array-hyper-unique": "^2.1.10",
     "bluebird": "^3.7.2",
     "crlf-normalize": "^1.0.26",

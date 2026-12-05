@@ -1,6 +1,6 @@
 {
   "name": "@lazy-cjk/static-build-zh-convert",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "靜態建構中文轉換資料 (Static build Chinese conversion data)",
   "keywords": [
     "char",
@@ -92,7 +92,7 @@
   },
   "devDependencies": {
     "@lazy-cjk/util": "^2.0.0",
-    "@lazy-cjk/zh-convert": "^2.0.0",
+    "@lazy-cjk/zh-convert": "^2.0.1",
     "@lazy-cjk/zh-convert-table": "^2.0.0"
   },
   "publishConfig": {
